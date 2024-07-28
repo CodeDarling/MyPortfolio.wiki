@@ -40,9 +40,10 @@ _PLEASE NOTE: The original image is rendered using **img src="url" width="" heig
 
 <img src="https://programmerhumor.io/wp-content/uploads/2024/07/programmerhumor-io-programming-memes-518ca44cfacdb1b.png" width="300" height="300" alt="Cat">
 
- - 
 
-Inserting an image 
+
+Inserting an image from GitHub Repository
+
 
 ## 3 Links <a id="Links"></a>
 
