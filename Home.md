@@ -15,20 +15,18 @@
 ***
 ## 1 Tables
 
-This is the code for creating a table:
+A table is key to create an overview of key elements in a text. 
+The structure looks like this:
 
 |col1|col2|col3|
 ---|---|---
 col1 text|col2 text|col3 text|
 
-In real life this will look like:
+In real life this will look something like this:
 
-|subject 1|subject 2|subject 3|
+|Concept|Instruction|Question|
 ---|---|---
-|Concept|Use it to provide conceptual information, answering "What is this?"|
-|Task|Use it to provide instructional information, answering "How to do this?"|
-|Reference|Use it to provide additional information, such as a table with reference values, or additional information|
----|---|---
-|This is the third space no. 1|
-|This is the third space no. 2|
-|This is the third space no. 3|
+|Concept|Use it to provide conceptual information, answering |"What is this?"|
+|Task|Use it to provide instructional information, answering "How to do this?"|"How to do this?"|
+|Reference|Use it to provide additional information, such as a table with more info|Ref. values etc.|
+
