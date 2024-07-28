@@ -64,9 +64,14 @@ An ordinary link would look like this:
 
 ## 4 Video <a id="Video"></a>
 
-In GitHub we can add and embed a video directly on the page like this:
+As of now, it is not possible to embed a video and have it play on the page.
+It is, however, possible to create a video link + embedded image but you will still need to leave the page.
+
+[![Chris Cohen video](https://img.youtube.com/vi/JOKR_31bfBk/0.jpg)](https://www.youtube.com/watch?v=JOKR_31bfBk)
 
 
+
+***
 
 ## 5 Code Formatting <a id="Code"></a>
 
