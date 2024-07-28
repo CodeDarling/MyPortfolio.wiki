@@ -9,7 +9,6 @@
 2. [Images](#Images)
 3. [Links](#Links)
 4. [Video](#Video)
-5. [Code formatting](#Code)
 
 
 ***
@@ -64,8 +63,8 @@ An ordinary link would look like this:
 
 ## 4 Video <a id="Video"></a>
 
-As of now, it is not possible to embed a video and have it play on the page.
-It is, however, possible to create a video link + embedded image but you will still need to leave the page.
+
+My absolute favorite ridiculous video on YouTube:
 
 [![Chris Cohen video](https://img.youtube.com/vi/JOKR_31bfBk/0.jpg)](https://www.youtube.com/watch?v=JOKR_31bfBk)
 
@@ -73,7 +72,9 @@ It is, however, possible to create a video link + embedded image but you will st
 
 ***
 
-## 5 Code Formatting <a id="Code"></a>
+
+
+
 
 
 
