@@ -18,14 +18,14 @@
 Text formatting can be done using the `**` and `_` and integrating HTML tags in the code.
 If you use a HTML tag for text formatting, you can still use Markdown for the text itself (bold/italic) 
 
-Simple text formatting (Markdown):
+**Simple text formatting (Markdown):**
 
 * This is an ordinary text
 * **This is a bold text**
 * _This is italic text_
 * Subtitles are rendered larger or bigger using the hash symbol (#)
 
-Simple text formatting (HTML)
+**Simple text formatting (HTML)**
 
 * <ins>This is an underlined text</ins>
 * This is a copyrighted text &copy;
