@@ -5,14 +5,39 @@
 # Table of Contents
 
 
-1. [Tables](#Tables)
+1. [Text & Formatting](#Text)
+2. [List & Tables](#Tables)
 2. [Images](#Images)
 3. [Links](#Links)
 4. [Video](#Video)
 
 
 ***
-## 1 Tables <a id="Tables"></a>
+## 1 Text & Formatting <a id="Text"></a>
+
+Text formatting can be done using the `**` and `_` and integrating HTML tags in the code.
+If you use a HTML tag for text formatting, you can still use Markdown for the text itself (bold/italic) 
+
+Simple text formatting (Markdown):
+
+* This is an ordinary text
+* **This is a bold text**
+* _This is italic text_
+* Subtitles are rendered larger or bigger using the hash symbol (#)
+
+Simple text formatting (HTML)
+
+* <ins>This is an underlined text</ins>
+* This is a copyrighted text &copy;
+* This is a trademark text &trade;
+* This is left arrows &larr;
+* This is right arrow &rarr;
+* This is up arrow &uarr;
+* This is down arrow &darr;
+
+***
+
+## 2 Tables <a id="Tables"></a>
 
 A table is key to create an overview of key elements in a text. 
 The structure typically looks like this:
@@ -29,6 +54,14 @@ In real life, this will look like:
 |Task|Use it to provide instructional information, answering "How to do this?"|"How to do this?"|
 |Reference|Use it to provide additional information, such as a table with more info|Ref. values etc.|
 
+A table with line breaks could look like this 
+
+_(remember to add the `</b>` tag after the first line)_:
+
+| Syntax      | Description |
+| ----------- | ----------- |
+| Header      | Title |
+| Paragraph   | First paragraph. <br> Second paragraph. |
 
 ***
 
