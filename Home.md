@@ -7,9 +7,9 @@
 
 1. [Text & Formatting](#Text)
 2. [List & Tables](#Tables)
-2. [Images](#Images)
-3. [Links](#Links)
-4. [Video](#Video)
+3. [Images](#Images)
+4. [Links](#Links)
+5. [Video](#Video)
 
 
 ***
@@ -65,7 +65,7 @@ _(remember to add the `</b>` tag after the first line)_:
 
 ***
 
-## 2 Images <a id="Images"></a>
+## 3 Images <a id="Images"></a>
 
 **Images can be inserted from external URLs and rendered using `img src="url" width="" height=""` instead of Markdown**
 
@@ -81,7 +81,7 @@ _(remember to add the `</b>` tag after the first line)_:
 ***
 
 
-## 3 Links <a id="Links"></a>
+## 4 Links <a id="Links"></a>
 
 
 How to create a mail link: Remember to add "mailto" before adding the email adress.
@@ -94,7 +94,7 @@ An ordinary link would look like this:
 
 ***
 
-## 4 Video <a id="Video"></a>
+## 5 Video <a id="Video"></a>
 
 
 My absolute favorite ridiculous video on YouTube:
