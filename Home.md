@@ -43,6 +43,7 @@ _PLEASE NOTE: The original image is rendered using **img src="url" width="" heig
 
 
 Inserting an image from GitHub Repository
+![MyBanner](banner.JPG)
 
 
 ## 3 Links <a id="Links"></a>
