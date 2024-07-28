@@ -1,4 +1,4 @@
-# Welcome to the MyPortfolio wiki
+# Welcome to MyPortfolio wiki
 
 ***
 
