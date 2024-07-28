@@ -7,9 +7,9 @@
 
 1. [Tables](#Tables)
 2. [Images](#Images)
-3. Links
-4. Video
-5. Code formatting
+3. [Links](#Links)
+4. [Video](#Video)
+5. [Code formatting](#Code)
 
 
 ***
@@ -31,5 +31,12 @@ In real life, this will look like:
 |Reference|Use it to provide additional information, such as a table with more info|Ref. values etc.|
 
 ## 2 Images <a id="Images"></a>
+
+## 3 Links <a id="Links"></a>
+
+## 4 Video <a id="Video"></a>
+
+## 5 Code Formatting <a id="Code"></a>
+
 
 
