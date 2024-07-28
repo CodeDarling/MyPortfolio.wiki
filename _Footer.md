@@ -1,0 +1,1 @@
+<center><a href="https://www.homemadeheaven.dk/"> My other site </a> | <a href="https://www.linkedin.com/in/anettebgard/"> Catch me on LinkedIn </a> | </center>
