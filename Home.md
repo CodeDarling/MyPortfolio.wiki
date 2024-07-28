@@ -32,6 +32,18 @@ In real life, this will look like:
 
 ## 2 Images <a id="Images"></a>
 
+Images can be inserted from external URLs. 
+
+_PLEASE NOTE: The original image is rendered using **img src="url" width="" height=""** tag and not Markdown_
+
+**_Rendered image:_**
+
+<img src="https://programmerhumor.io/wp-content/uploads/2024/07/programmerhumor-io-programming-memes-518ca44cfacdb1b.png" width="300" height="300" alt="Cat">
+
+ - 
+
+Inserting an image 
+
 ## 3 Links <a id="Links"></a>
 
 ## 4 Video <a id="Video"></a>
