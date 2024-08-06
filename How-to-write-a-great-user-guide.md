@@ -9,7 +9,7 @@ A user guide provides steps to achieve a desired outcome, by listing specific ta
 
 To write a user guide, it is important to know - for example:
 
-1.  **How **to use the product for which the guide is intended 
+1.  **How** to use the product for which the guide is intended 
 2. Which feature is the guide for - is it a quick start guide or an advanced feature => This will determine the user mapping too
 3. **The audience **for whom the user guide is intended (who, why, where, when, how, which etc.)
 4. **The desired result/goal:** How will **the user** measure his/her success by following the steps? 
@@ -32,9 +32,9 @@ It is also important to agree on a time-frame and the reviewers. This can be don
 * Ensure the guide will prove efficient in solving a specific issue for the user
 * Ensure to on-board the most important people for this task, and align expectations
 * Research the topic: 
-  > List information sources (people/material/product)
-  Important details to include
-  Evaluate existing material 
+    List information sources (people/material/product)
+    Important details to include
+    Evaluate existing material 
 * Map users, user scenarios, information needs etc. (see list above)
 * Complete the task / steps yourself, to ensure you understand everything sufficiently
 
