@@ -15,3 +15,12 @@ To write a user guide, the author must know several things, included (but not or
 * Which keywords is important to include for easy scannability
 * Etc.
 
+## References
+
+### You can download the guide as a PDF here or click on the image below to enlarge it 
+[Download the file as a PDF here](https://github.com/CodeDarling/MyPortfolio/blob/79cb4a8c6fb6580df82685a116bf11e4eb754e89/Infographic%20-%20how%20to%20create%20great%20user%20guides.pdf)
+
+***
+
+![Infographic: how to create a great user guide ](https://github.com/CodeDarling/MyPortfolio/blob/79cb4a8c6fb6580df82685a116bf11e4eb754e89/Infographic%20-%20how%20to%20create%20a%20great%20user%20guide.png)
+
