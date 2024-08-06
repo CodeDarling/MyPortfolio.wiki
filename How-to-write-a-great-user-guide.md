@@ -29,9 +29,12 @@ It is also important to agree on a time-frame and the reviewers. This can be don
 
 ### 2.1 Important steps to complete before you begin writing:
 
-* Ensure that the content will prove efficient in solving a specific challenge or issue for users as well as the organization
-* Ensure that the most important people for this task is on-board to ensure collaboration and alignment of expectations
-* Research the topic: List information sources and important details (people, documents, the product etc.) 
+* Ensure the guide will prove efficient in solving a specific issue for the user
+* Ensure to on-board the most important people for this task, and align expectations
+* Research the topic: 
+  List information sources (people/material/product)
+  Important details to include
+  Evaluate existing material 
 * Map users, user scenarios, information needs etc. (see list above)
 * Complete the task / steps yourself, to ensure you understand everything sufficiently
 
@@ -59,14 +62,14 @@ Following the advice above, you:
 ### 2.2 - Example 
 
 1. From the work you have done, start drawing/sketching a loose placement of elements for
-  1.1 The text (step-by-step, bullets
-  1.2 Visual elements (screenshots, video etc.)
-  1.3 Other elements such as glossary of key concepts, translations/abbreviations etc.
+1.1 The text (step-by-step, bullets
+1.2 Visual elements (screenshots, video etc.)
+1.3 Other elements such as glossary of key concepts, translations/abbreviations etc.
 2. Write the step-by-step instructions 
-  2.1 Front-load sentences with the problem + specific keywords attached to it by users
-  2.2 Use a maximum of 2-3 lines per paragraph
+2.1 Front-load sentences with the problem + specific keywords attached to it by users
+2.2 Use a maximum of 2-3 lines per paragraph
 3. When done, reach out to the people listed as reviewers and testers 
-  3.1 Give them a deadline for the review - ideally this is a couple of days before the actual deadline
+3.1 Give them a deadline for the review - ideally this is a couple of days before the actual deadline
 4. Test the guide on a non-user for maximum readability (if possible)
 5. Collect feedback from your colleagues and users and make sure to include it in the file for future application - ideally this is done in a separate system, available for every employee in the organization
 
