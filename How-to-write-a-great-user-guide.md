@@ -4,12 +4,10 @@ Writing user guides / step-by-step guides can be a complex task.
 The content below will enlighten some of the steps needed to achieve the goal and create a successful user scenario.
 
 ## 1 What is a user guide?
-A user guide provides steps to achieve a desired outcome. 
-It does this by listing a specific described amount of tasks and/or steps to follow to achieve the desired outcome.
-A user guide will provide only the essential information needed to complete a task.
+A user guide provides steps to achieve a desired outcome, by listing specific tasks/steps one must follow to achieve an outcome. only <U>essential</u> information is needed in a user guide 
 
 
-To write a user guide, it is important to know:
+To write a user guide, it is important to know - for example:
 
 1.  **How **to use the product for which the guide is intended 
 2. Which feature is the guide for - is it a quick start guide or an advanced feature => This will determine the user mapping too
@@ -19,13 +17,15 @@ To write a user guide, it is important to know:
 6. **The user's preferred media** to consume the provided information and how they use it (age group, technical skill level, educational level etc.)
 7. Whether the user will be **<u>evaluated</u>** by others while doing it by e.g. a manager or others
 8. What **user keywords** need to be included for easy scannability / reading?
-9. ...And the list goes on.
+9. ...And the list goes on
 
 ## 2 How to create great user guides
 
-The most important before starting is to ensure the right information is available - and where.
-This can be done by creating questions and answers (FAQ) with relevant and essential information available to you
-You will also need to map who has ordered the guide, as well as the agreed time-frame and who will be reviewing the content. This can be done in a simple Excel-sheet or a more organized tool such as Trello or other document management systems.
+Make sure the right information is available and you know where to find it. 
+
+List who to contact / who has the essential information 
+
+It is also important to agree on a time-frame and the reviewers. This can be done in a simple Excel-sheet or a more organized tool such as Trello or other document management systems.
 
 ### 2.1 Important steps to complete before you begin writing:
 
