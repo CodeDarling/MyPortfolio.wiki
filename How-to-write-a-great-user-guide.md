@@ -74,7 +74,7 @@ Following the advice above, you:
 5. Collect feedback from your colleagues and users and make sure to include it in the file for future application - ideally this is done in a separate system, available for every employee in the organization
 
 
-## References / Visual content
+## References 
 
 ### You can download the guide as a PDF here or click on the image below to enlarge it 
 [Download the file as a PDF here](https://github.com/CodeDarling/MyPortfolio/blob/79cb4a8c6fb6580df82685a116bf11e4eb754e89/Infographic%20-%20how%20to%20create%20great%20user%20guides.pdf)
