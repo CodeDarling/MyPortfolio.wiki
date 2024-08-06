@@ -32,7 +32,7 @@ It is also important to agree on a time-frame and the reviewers. This can be don
 * Ensure the guide will prove efficient in solving a specific issue for the user
 * Ensure to on-board the most important people for this task, and align expectations
 * Research the topic: 
-  List information sources (people/material/product)
+  > List information sources (people/material/product)
   Important details to include
   Evaluate existing material 
 * Map users, user scenarios, information needs etc. (see list above)
