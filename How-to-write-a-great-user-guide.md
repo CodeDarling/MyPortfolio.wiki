@@ -4,8 +4,8 @@ Writing user guides / step-by-step guides can be a complex task.
 The content below will enlighten some of the steps needed to achieve the goal and create a successful user scenario.
 
 ## 1 What is a user guide?
-A user guide is a task that achieves a goal by following a numbered amount of steps that will create a desired result.
-To write a user guide, the author must know several things, included (but not ordered):
+A user guide is a task that achieves a goal by following a numbered amount of steps for a desired result.
+To write a user guide, it is important to know:
 
 1.  **How **to use the product for which the guide is intended 
 2. Which feature is the guide for - is it a quick start guide or an advanced feature => This will determine the user mapping too
