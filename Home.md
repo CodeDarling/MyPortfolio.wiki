@@ -1,4 +1,11 @@
-# Table of Contents
+# Technical Writing (TW)
+
+
+`In a nutshell, technical writing aids SOMEONE in doing SOMETHING to achieve a GOAL.`
+
+In essence, TW removes all <u>non-essential</u> information from a text and only leave behind what the users <u>needs</>.
+
+## Table of Contents
 
 - **1 WHAT IS TECHNICAL WRITING**
     - **_Functional vs. task oriented documentation_**
