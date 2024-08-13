@@ -5,7 +5,14 @@
 
 In essence, TW removes all <u>non-essential</u> information from a text and only leave behind what the users <u>needs</>
 
-![Randall Munroe - support questions](https://github.com/CodeDarling/MyPortfolio/blob/098b7abf91151d07dc63b2fa42e1ce6abb412e86/technical_support_randall_munroe.png)
+***
+
+<img src="https://github.com/CodeDarling/MyPortfolio/blob/098b7abf91151d07dc63b2fa42e1ce6abb412e86/technical_support_randall_munroe.png" 
+width="400"
+height="500"
+/>
+
+***
 
 ## Table of Contents
 
@@ -44,5 +51,3 @@ In essence, TW removes all <u>non-essential</u> information from a text and only
     - _Definition of a TASK hierarchy_
  
   
-# 
-    
