@@ -1,4 +1,4 @@
-# Technical Writing (TW) & Documentation
+# Technical Writing (TW) 
 
 ## Definition of technical writing:
 
@@ -15,7 +15,7 @@
 
 ## Table of Contents
 
-- **WHAT IS TECHNICAL WRITING & DOCUMENTATION**
+- **WHAT IS TECHNICAL WRITING**
     - _Functional vs. task oriented documentation_
         - Examples
     - _Structured Writing_
@@ -45,4 +45,8 @@
     - _3 core concepts in DITA (Document, maps, files)_
     - _Definition of a TASK hierarchy_
  
-  
+## What is technical writing 
+
+## How to write technical documentation
+
+## References
