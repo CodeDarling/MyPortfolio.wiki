@@ -1,4 +1,4 @@
-# Technical Writing (TW)
+# Technical Writing (TW) & Documentation
 
 ## Definition of technical writing:
 
