@@ -33,8 +33,8 @@
     - _The writing process_
         - Example
     - _Feedback from the users_
-        - How to organize an efficient feedback system
-        - Tools: Card sorting
+        - How to organize feedback 
+        - Tools 
         - Example
 - **3 REFERENCES**
     - _List of questions to define audience and information needs_
