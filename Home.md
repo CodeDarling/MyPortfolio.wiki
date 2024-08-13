@@ -3,7 +3,9 @@
 
 `In a nutshell, technical writing aids SOMEONE in doing SOMETHING to achieve a GOAL.`
 
-In essence, TW removes all <u>non-essential</u> information from a text and only leave behind what the users <u>needs</>.
+In essence, TW removes all <u>non-essential</u> information from a text and only leave behind what the users <u>needs</>
+
+![Randall Munroe - support questions](https://github.com/CodeDarling/MyPortfolio/blob/098b7abf91151d07dc63b2fa42e1ce6abb412e86/technical_support_randall_munroe.png)
 
 ## Table of Contents
 
