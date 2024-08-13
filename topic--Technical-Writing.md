@@ -28,7 +28,8 @@
 - **3 REFERENCES**
     - _List of questions to define audience and information needs_
     - _The 7 most common information types in a document_
-    - Definition of DITA 
+    - _The <topic> tag
+    - _Definition of DITA_ 
     - _3 core <tags> used in DITA_
     - _3 core concepts in DITA (Document, maps, files)_
     - _Definition of a TASK hierarchy_
