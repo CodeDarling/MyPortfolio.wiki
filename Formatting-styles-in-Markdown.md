@@ -1,7 +1,3 @@
-# Welcome to MyPortfolio wiki
-
-***
-
 # Table of Contents
 
 
