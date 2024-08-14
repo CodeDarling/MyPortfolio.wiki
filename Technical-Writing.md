@@ -33,7 +33,7 @@ Technical writing is great - but not limited to content such as:
     - [Feedback from the users](#task_feedback)
         - [_How to organize feedback_](#task_organize_feedback) 
         - [_Tools_](#task_tools) 
-- **3 REFERENCES**
+- **REFERENCES**
     - [_List of questions to define audience and information needs_](#ref_audience)
     - [_The 7 most common information types in a document_](#ref_infotypes)
     - [_The <topic> tag_](#ref_topic)
