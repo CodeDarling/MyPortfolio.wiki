@@ -4,7 +4,7 @@
 
 `In a nutshell, technical writing aids SOMEONE in doing SOMETHING to achieve a GOAL` 
 \
-`=> In essence, TW removes all non-essential information from a text and only leave behind what the users need:`
+`=> In essence, TW removes all non-essential information from a text and leave only what a user need:`
 \
 \
 \
@@ -47,6 +47,14 @@
  
 ## What is technical writing 
 
+### Functional Documentation
+
+### Task-oriented Documentation
+
+### Examples
+
+
 ## How to write technical documentation
+
 
 ## References
