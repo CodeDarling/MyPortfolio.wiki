@@ -38,7 +38,7 @@ Technical writing is great - but not limited to content such as:
     - [_The 7 most common information types in a document_](#ref_infotypes)
     - [_The <topic> tag_](#ref_topic)
     - [_Definition of DITA_](#ref_dita) 
-    - [_3 core <tags> used in DITA_](#ref_ditatags)
+    - [_3 core tags used in DITA_](#ref_ditatags)
     - [_3 core concepts in DITA_](#ref_ditaconcepts)
     - [_Definition of a TASK hierarchy_](#ref_hierarchy)
  
