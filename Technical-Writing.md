@@ -105,16 +105,17 @@ The content in any such documents each have its own requirements for optimal use
 
 ### Example: Task-oriented documentation 
 
-TOD relies heavily on visuals, such as:
+TOD usually relies on visuals such as:
 
 * Infographics
 * Pictures of humans using the product
 * Interactive / Video content 
 * Short paragraphs of 2-3 lines each
 * Front-loaded sentences and user keywords
-* Bullets and other lists
-* A glossary in the margin
-* 
+* Bullets, lists and tables
+* A glossary 
+* Table of Contents (TOC) for larger documents
+* A harmonious color theme
 
 
 Typical examples of TOD are:
@@ -127,7 +128,13 @@ Typical examples of TOD are:
 * Procedure documents, workflows 
 * etc.
 
-
+**Visual example of a TOD:**
+\
+\
+<img src="https://github.com/CodeDarling/MyPortfolio/blob/32837233eb00693629650019a115fb8ae44c7cda/Taskoriented_documentation_example.png"
+height="400"
+width="150"
+/>
 
 
 
