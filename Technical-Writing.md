@@ -90,7 +90,7 @@ height="300"
 
 ### Task-oriented Documentation <a id="concept_taskdocu"></a>
 
-**Task-oriented documentation** (TOD) is the main focus for 99% of all technical writers. While the functional documentation explains "The WHAT" of a product, TOD will explain "The HOW". 
+**Task-oriented documentation** (TOD) is the main focus of 99% of technical writers. While the functional documentation explains "The WHAT" of a product, TOD will explain "The HOW". 
 \
 This is done by providing clear instructions on how to achieve a desired result by performing a list of specified action(s) or steps. 
 \
