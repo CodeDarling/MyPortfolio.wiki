@@ -61,9 +61,25 @@ The result: When content is streamlined and harmonized it can save a lot of time
 
 ### Functional Documentation <a id="concept_functional"></a>
 
-Functional documentation is the name for the very first 
+Functional documentation is for when a user is first starting to use a product.
+\
+The goal of a functional documentation describes what the user sees, either on the screen or when unboxing a physical product. 
+\
+The functional documentation must include a listing of all the product elements and functions on the screen/the product, including their purpose. 
+\
+The functional documentation follows the specific order of how elements appear when using the product or software for the first time. It is advised to use plenty of screenshots or other visual materials for this type of documentation.
+\
+\
 
-### Example: Functional documentation <a id="concept_ex_functional"></a>
+### Examples of functional documentation <a id="concept_ex_functional"></a>
+
+Functional documentation has many forms - some of those include (but are not limited to):
+
+* "Getting Started Guides" when users unbox a new product
+* Quick Start pages or documents when a user has signed up to a digital product or service
+* Assemble manuals for e.g. furniture
+* Visual guides such as treasure maps or simple road maps 
+
 
 ### Task-oriented Documentation <a id="concept_taskdocu"></a>
 
