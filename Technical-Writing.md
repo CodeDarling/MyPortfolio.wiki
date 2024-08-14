@@ -4,6 +4,7 @@
 \
 `=> In essence, TW removes all non-essential information from a text and leave only what a user need:`
 \
+\
 Technical writing is great - but not limited to content such as:
 
 * Product academies (relating to a product)
