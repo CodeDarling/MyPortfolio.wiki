@@ -12,12 +12,7 @@ Technical writing is great - but not limited to content such as:
 * Organizing internal knowledge in a company
 * Chatbots (or writing scripts for AI / bots)
 * ...and many more. 
-\
-\
-<img src="https://github.com/CodeDarling/MyPortfolio/blob/fa38634508b21c78be65013a0f09feb5932aa074/standards.png" 
-/>
-\
-\
+
 ***
 
 ## Table of Contents
@@ -47,7 +42,22 @@ Technical writing is great - but not limited to content such as:
     - [_3 core concepts in DITA (Document, maps, files)_](#ref_ditaconcepts)
     - [_Definition of a TASK hierarchy_](#ref_hierarchy)
  
-## What is technical writing 
+## Technical Writing for software documentation
+ 
+In software documentation two types of documentation is widely used to structure documentation: 
+\
+\
+**Functional** and **task-oriented documentation**.
+\
+\
+Knowing how to harmonize and structure documentation allows allows a company to increase productivity and spend time on the (most) important things.
+\
+\
+The result: When content is streamlined and harmonized it can save a lot of time in production:
+\
+\
+<img src="https://github.com/CodeDarling/MyPortfolio/blob/fa38634508b21c78be65013a0f09feb5932aa074/standards.png" 
+/>
 
 ### Functional Documentation <a id="concept_functional"></a>
 
