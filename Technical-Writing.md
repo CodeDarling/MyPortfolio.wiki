@@ -105,6 +105,16 @@ The content in any such documents each have its own requirements for optimal use
 
 ### Example: Task-oriented documentation 
 
+Typical examples of TOD are:
+* FAQ's, Trouble shooting guides, Step-by-Step guides
+* Setup or instruction manuals
+* User guides / manuals
+* Workflows
+* Scripts for customer service 
+* Release notes
+* Procedure documents, workflows 
+* etc.
+
 TOD usually relies on visuals such as:
 
 * Infographics
@@ -116,17 +126,6 @@ TOD usually relies on visuals such as:
 * A glossary 
 * Table of Contents (TOC) for larger documents
 * A harmonious color theme
-
-
-Typical examples of TOD are:
-* FAQ's, Trouble shooting guides, Step-by-Step guides
-* Setup or instruction manuals
-* User guides / manuals
-* Workflows
-* Scripts for customer service 
-* Release notes
-* Procedure documents, workflows 
-* etc.
 
 **Visual example of a TOD:**
 \
