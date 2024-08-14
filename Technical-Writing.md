@@ -1,5 +1,3 @@
-# Technical Writing (TW) 
-
 ## Definition of technical writing:
 
 `In a nutshell, technical writing aids SOMEONE in doing SOMETHING to achieve a GOAL` 
