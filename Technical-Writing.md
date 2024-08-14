@@ -18,7 +18,7 @@ Technical writing is great - but not limited to content such as:
 ## Table of Contents
 
 - **TECHNICAL WRITING IN SOFTWARE DOCUMENTATION**
-    - [Functional documentation_](#concept_functional)
+    - [Functional documentation](#concept_functional)
     - [Task-oriented documentation](#concept_taskdocu)
     - [Structured Writing](#concept_structured)
         - [_Information mapping_](#concept_infomap)
