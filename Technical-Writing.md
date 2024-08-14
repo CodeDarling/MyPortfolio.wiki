@@ -50,7 +50,7 @@ In software documentation two types of documentation is widely used to structure
 **Functional** and **task-oriented documentation**.
 \
 \
-Knowing how to harmonize and structure documentation allows allows a company to increase productivity and spend time on the (most) important things.
+Knowing how to harmonize and structure documentation allows a company to increase productivity and spend time on the (most) important things.
 \
 \
 The result: When content is streamlined and harmonized it can save a lot of time in production...
