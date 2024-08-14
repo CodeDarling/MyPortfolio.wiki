@@ -53,13 +53,15 @@ In software documentation two types of documentation is widely used to structure
 Knowing how to harmonize and structure documentation allows allows a company to increase productivity and spend time on the (most) important things.
 \
 \
-The result: When content is streamlined and harmonized it can save a lot of time in production:
+The result: When content is streamlined and harmonized it can save a lot of time in production...
 \
 \
 <img src="https://github.com/CodeDarling/MyPortfolio/blob/fa38634508b21c78be65013a0f09feb5932aa074/standards.png" 
 />
 
 ### Functional Documentation <a id="concept_functional"></a>
+
+Functional documentation is the name for the very first 
 
 ### Example: Functional documentation <a id="concept_ex_functional"></a>
 
