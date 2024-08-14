@@ -170,7 +170,7 @@ width="150"
 
 ### Example: Research
 
-### The writing process <a id="task_writing"</a>
+### The writing process <a id="task_writing"></a>
 
 ### Example: The writing process 
 
