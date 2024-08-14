@@ -1,7 +1,7 @@
 Glossary sidebar
 
 
-* HTML: A formatting language for web pages
+* TW: Technical writing - an art in and of itself
 * Code: Magic stuff that only unicorns know
-* CodeDarling: Well, I had to call my GitHub something, eh?
+* CodeDarling: Well, I had to call my GitHub something...
 
