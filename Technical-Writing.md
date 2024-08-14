@@ -4,16 +4,24 @@
 \
 `=> In essence, TW removes all non-essential information from a text and leave only what a user need:`
 \
+Technical writing is great - but not limited to content such as:
+
+* Product academies (relating to a product)
+* Knowledge bases (e.g. as FAQs, guides etc.)
+* Organizing internal knowledge in a company
+* Chatbots (or writing scripts for AI / bots)
+* ...and many more. 
 \
 \
 <img src="https://github.com/CodeDarling/MyPortfolio/blob/fa38634508b21c78be65013a0f09feb5932aa074/standards.png" 
 />
-
+\
+\
 ***
 
 ## Table of Contents
 
-- **WHAT IS TECHNICAL WRITING**
+- **TECHNICAL WRITING IN SOFTWARE DOCUMENTATION**
     - [Functional documentation_](#concept_functional)
     - [Task-oriented documentation](#concept_taskdocu)
     - [Structured Writing](#concept_structured)
