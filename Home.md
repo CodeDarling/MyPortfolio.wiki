@@ -16,28 +16,20 @@
 ## Table of Contents
 
 - **WHAT IS TECHNICAL WRITING**
-    - [_Functional documentation_](#concept_functional)
-        - [Example](#)
-    - [_Task-oriented documentation_]
-        - [Example](#)
-    - [_Structured Writing_](#)
-        - [Information mapping](#)
-        - [DITA](#)
-        - [XML & tags](#)
-        - [Examples](#)
-    - [_Information architecture_](#) 
-        - [Example](#)
+    - [Functional documentation_](#concept_functional)
+    - [Task-oriented documentation]
+    - [Structured Writing](#)
+        - [_Information mapping_](#)
+        - [_DITA_](#)
+        - [_XML & tags_](#)
+    - [Information architecture](#) 
 - **HOW TO WRITE TECHNICAL DOCUMENTATION**
-    - [_Define audience and user scenarios_](#)
-        - [Example](#)
-    - [_Research_](#)
-        - [Example](#)
-    - [_The writing process_](#)
-        - [Example](#)
-    - [_Feedback from the users_](#)
-        - [How to organize feedback](#) 
-        - [Tools](#) 
-        - [Example](#)
+    - [Define audience and user scenarios](#)
+    - [Research](#)
+    - [The writing process](#)
+    - [Feedback from the users](#)
+        - [_How to organize feedback_](#) 
+        - [_Tools_](#) 
 - **3 REFERENCES**
     - [_List of questions to define audience and information needs_](#)
     - [_The 7 most common information types in a document_](#)
