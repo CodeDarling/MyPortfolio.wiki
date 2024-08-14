@@ -83,7 +83,7 @@ Functional documentation has many forms - some of those include (but are not lim
 \
 Visual example of functional documentation:
 
-<img src="https://github.com/CodeDarling/MyPortfolio/blob/989f935fc3a598237fdcb56648d13394c3fe4a20/Quick%20Start%20Guide%20example.jpg" 
+<img src="https://github.com/CodeDarling/MyPortfolio/blob/1ca8bee3874c3a2ddf369e0aa5149227bb702a73/Quick%20Start%20Guide%20example_final.png" 
 width="400" 
 height="300"
 />
