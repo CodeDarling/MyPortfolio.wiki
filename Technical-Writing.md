@@ -63,7 +63,7 @@ The result: When content is streamlined and harmonized it can save a lot of time
 
 **Functional documentation** is for first time use of a product or service.
 \
-The functional documentation must include a listing of all the elements on the screen, their function/purpose and the order these appear in.
+The functional documentation must include a listing of all the elements on the screen, their function/purpose and the order they appear in.
 \
 \
 Functional documentation guides a user through using the product for the very first time. This method can be applied for both digital and physical products. 
