@@ -19,5 +19,5 @@ In DITA there is 3 core goals:
 ### 3 key concepts in DITA
 
 - `DITA Documents` which is organized in `topics` 
-- `DITA Maps` which organizes `topics` into structured information
-- `DITAMAP File` which organize DITA maps / site maps of info for several `topics` at a time
+- `DITA Maps` which organizes `topics` into structured information and content
+- `DITAMAP File` which organize `DITA Maps`/ site maps of information for several DITA `topics` at a time
