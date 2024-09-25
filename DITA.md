@@ -1,6 +1,6 @@
 [> Return to main menu](https://github.com/CodeDarling/MyPortfolio/wiki)
 
-### Definition of DITA
+## Definition of DITA
 
 DITA is an abbreviation of the four words
 \
