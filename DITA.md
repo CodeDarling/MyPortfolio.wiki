@@ -32,7 +32,7 @@ It uses three main info blocks / elements from Robert E Horn's information mappi
 Each of the above mentioned info block can be expanded even further using various sub-tags related to each one.
 
 
-### How to organize large amounts of information in DITA 
+### How to organize large amounts of data using DITA 
 
 There are three core concepts in DITA when structuring data in a consistent way:
 
