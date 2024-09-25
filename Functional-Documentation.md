@@ -1,3 +1,5 @@
+[> Return to main menu](https://github.com/CodeDarling/MyPortfolio/wiki)
+
 ### Functional Documentation <a id="concept_functional"></a>
 
 **Functional documentation** is for first time use of a product or service.
