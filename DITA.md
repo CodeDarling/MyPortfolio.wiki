@@ -36,7 +36,7 @@ Each of the above mentioned info block can be expanded even further using variou
 
 There are three core concepts in DITA when structuring data in a consistent way:
 
-- `DITA Documents: Each document addresses one `topic` 
+- `DITA Documents`: Each document addresses one `topic` 
 - `DITA Maps` or `Topic Map` which are used to organize a hierarchy of `topics` 
 - `DITAMAP File` is a set structure of `DITA Maps`/ site maps 
 
