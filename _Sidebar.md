@@ -1,4 +1,4 @@
-Glossary sidebar
+GLOSSARY
 
 
 * TW: Technical writing - an art in and of itself
