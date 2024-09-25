@@ -1,6 +1,8 @@
-Structured Writing (SW) is a term used to organize content for a user to achieve a desired goal
+[> Return to main menu](https://github.com/CodeDarling/MyPortfolio/wiki)
+
 
 ### Definition of structured writing
+Structured Writing (SW) is a term used to organize content for a user to achieve a desired goal
 
 Robert E. Horn was the first person to label content and organize it in a conceptualized way. Today we do not use the term "Structured Writing" to describe the act itself when making content, but it aids to know the background story of where technical writing sprang from.
 
