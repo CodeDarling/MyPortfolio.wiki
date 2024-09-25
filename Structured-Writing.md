@@ -4,7 +4,7 @@
 ### Definition of structured writing
 Structured Writing (SW) is a term used to organize content for a user to achieve a desired goal
 
-Robert E. Horn was the first person to label content and organize it in a conceptualized way. Today we do not use the term "Structured Writing" to describe the act itself when making content, but it aids to know the background story of where technical writing sprang from.
+Robert E. Horn was the first person to label content and organize it in a conceptualized way. Today we do not use the term "Structured Writing" to describe technical writing, but it aids to know the background story and importance in the development of technical documentation and technical writing.
 
 ### Robert E. Horn
 Robert E. Horn was a political scientist who worked at Harvard, Stanford and Columbia University within a wide area of topics. The most wellknown contribution he made in the field of technical documentation was perhaps his coining of the term "Information Mappping". [Source](https://en.wikipedia.org/wiki/Robert_E._Horn)
