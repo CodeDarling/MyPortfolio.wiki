@@ -10,7 +10,7 @@ DITA is an abbreviation of the four words
 
 ## DITA - A standard for Structured Writing (Robert E. Horn)
 
-DITA is a modern day name for the process of structuring and organizing information into certain info types or `info blocks`. It originates from Robert E. Horn's theory of ["Structured Writing"](https://github.com/CodeDarling/MyPortfolio/wiki/Structured-Writing) and today DITA is used by technical writers in the technical writing process of organizing content.
+DITA is a modern day name for the process of structuring and organizing information into certain info types or `info blocks`. It originates from Robert E. Horn's theory of ["Structured Writing"](https://github.com/CodeDarling/MyPortfolio/wiki/Structured-Writing) and today DITA is used by technical writers all over the world.
 \
 \
 In DITA there is 3 core goals:
