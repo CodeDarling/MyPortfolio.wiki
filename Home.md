@@ -1,4 +1,32 @@
-## Definition of technical writing:
+## Table of Contents
+
+#### TECHNICAL WRITING 
+- [DEFINITION of technical writing](#definition) 
+- [Functional Documentation](https://github.com/CodeDarling/MyPortfolio/wiki/Functional-Documentation)
+- [Task-oriented Documentation](https://github.com/CodeDarling/MyPortfolio/wiki/Task%E2%80%90oriented-documentation)
+- [Structured Writing](#concept_structured)
+   - [_Information mapping_](#concept_infomap)
+   - [_DITA_](#concept_dita)
+   - [_XML & tags_](#concept_xml)
+   - [Information architecture](#concept_architecture) 
+#### HOW TO WRITE TECHNICAL DOCUMENTATION 
+- [Define audience](#task_audience) 
+- [Define user scenarios](#task_scenario)
+- [Research](#task_research)
+- [The writing process](#task_writing)
+- [Feedback from the users](#task_feedback)
+- [How to organize feedback](#task_organize_feedback) 
+  - [_Tools_](#task_tools) 
+#### REFERENCES
+- [_List of questions to define audience and information needs_](#ref_audience)
+- [_The 7 most common information types in a document_](#ref_infotypes)
+- [_The topic tag_](#ref_topic)
+- [_Definition of DITA_](#ref_dita) 
+- [_3 core tags used in DITA_](#ref_ditatags)
+- [_3 core concepts in DITA_](#ref_ditaconcepts)
+- [_Definition of a TASK hierarchy_](#ref_hierarchy)
+ 
+## Definition of technical writing: <a id="definition"></a>
 
 `In a nutshell, technical writing aids SOMEONE in doing SOMETHING to achieve a GOAL` 
 \
@@ -15,33 +43,7 @@ Technical writing is great - but not limited to content such as:
 
 ***
 
-## Table of Contents
 
-- **TECHNICAL WRITING IN SOFTWARE DOCUMENTATION**
-    - [Functional Documentation](https://github.com/CodeDarling/MyPortfolio/wiki/Functional-Documentation)
-    - [Task-oriented Documentation](https://github.com/CodeDarling/MyPortfolio/wiki/Task%E2%80%90oriented-documentation)
-    - [Structured Writing](#concept_structured)
-        - [_Information mapping_](#concept_infomap)
-        - [_DITA_](#concept_dita)
-        - [_XML & tags_](#concept_xml)
-    - [Information architecture](#concept_architecture) 
-- **HOW TO WRITE TECHNICAL DOCUMENTATION**
-    - [Define audience](#task_audience) 
-    - [Define user scenarios](#task_scenario)
-    - [Research](#task_research)
-    - [The writing process](#task_writing)
-    - [Feedback from the users](#task_feedback)
-        - [_How to organize feedback_](#task_organize_feedback) 
-        - [_Tools_](#task_tools) 
-- **REFERENCES**
-    - [_List of questions to define audience and information needs_](#ref_audience)
-    - [_The 7 most common information types in a document_](#ref_infotypes)
-    - [_The topic tag_](#ref_topic)
-    - [_Definition of DITA_](#ref_dita) 
-    - [_3 core tags used in DITA_](#ref_ditatags)
-    - [_3 core concepts in DITA_](#ref_ditaconcepts)
-    - [_Definition of a TASK hierarchy_](#ref_hierarchy)
- 
 ## Technical Writing for software documentation
  
 In software documentation two types of documentation is widely used to structure documentation: 
