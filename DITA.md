@@ -48,11 +48,8 @@ There are three core concepts in DITA when structuring data in a consistent way:
 - It defines related links to other `topics`
 - It defines the authoring context
 
-A `DITA Map` does this by using DITA supported tags, also called XML tags + non-DITA elements such as HTML and TXT files. Today DITA is the preferred standard for writing / using XML tags.
+A `DITA Map` does this by using DITA supported tags (XML) + non-DITA elements such as HTML and TXT files. 
 
-### 
-
-These three make up a large portion of any documents used for technical instructions or documentation.
 
 
 
