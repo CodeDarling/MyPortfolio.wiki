@@ -1,4 +1,4 @@
-[Return to main menu](https://github.com/CodeDarling/MyPortfolio/wiki)
+[> Return to main menu](https://github.com/CodeDarling/MyPortfolio/wiki)
 
 ### Definition of DITA
 
