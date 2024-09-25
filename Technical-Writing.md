@@ -47,13 +47,10 @@ Technical writing is great - but not limited to content such as:
 In software documentation two types of documentation is widely used to structure documentation: 
 \
 \
-**Functional** and **task-oriented documentation**.
+**FUNCTIONAL** and **TASK-ORIENTED** documentation
 \
 \
-Knowing how to harmonize and structure documentation allows a company to increase productivity and spend time on the (most) important things.
-\
-\
-The result: When content is streamlined and harmonized it can save a lot of time in production...
+Knowing how to harmonize and structure documentation allows a company to increase productivity and spend time on the (most) important things. Streamlined and harmonized content can save a lot of time ...
 \
 \
 <img src="https://github.com/CodeDarling/MyPortfolio/blob/fa38634508b21c78be65013a0f09feb5932aa074/standards.png" 
@@ -63,25 +60,20 @@ The result: When content is streamlined and harmonized it can save a lot of time
 
 **Functional documentation** is for first time use of a product or service.
 \
-The functional documentation must include a listing of all the elements on the screen, their function/purpose and the order they appear in.
+**Functional documentation** must include a listing of all the elements on the screen, their function/purpose and the order they appear in.
 \
 \
-Functional documentation guides a user through using the product for the very first time. This method can be applied for both digital and physical products. 
-\
-\
-It is advised to use plenty of screenshots or other visual materials such as videos or infographics.
+**Functional documentation** guides a user through using the product for the very first time. This method can be applied for both digital and physical products and it can be beneficial to include various types of visual elements in the content.
 
-### Examples of functional documentation <a id="concept_ex_functional"></a>
+### Example: Functional documentation <a id="concept_ex_functional"></a>
 
-Functional documentation has many forms - some of those include (but are not limited to):
-
-* "Getting Started Guides" when users unbox a new product
-* Quick Start pages or documents when a user has signed up to a digital product or service
-* Assemble manuals for e.g. furniture
-* Visual guides such as treasure maps or simple road maps 
+* "Getting Started Guides" 
+* Quick Start Guides (e.g. for unboxing products) 
+* Assemble manuals (e.g. assembling furniture)
+* Visual guides (e.g. treasure maps or simple road maps)
 
 \
-Visual example of functional documentation:
+### Example: Functional Documentation (w/ visuals)
 
 <img src="https://github.com/CodeDarling/MyPortfolio/blob/1ca8bee3874c3a2ddf369e0aa5149227bb702a73/Quick%20Start%20Guide%20example_final.png" 
 width="400" 
@@ -90,45 +82,38 @@ height="300"
 
 ### Task-oriented Documentation <a id="concept_taskdocu"></a>
 
-**Task-oriented documentation** (TOD) is the main focus of 99% of technical writers. 
+**Task-oriented documentation** (named **TOD**) makes up 90% of any documentation. 
  \
-While the functional documentation explains "The WHAT" of a product, TOD will explain "The HOW". 
+While the functional documentation explains "The WHAT", TOD will explain "The HOW" by providing instructions (steps) on how the user achieve a goal. 
 \
 \
-This is done by providing clear instructions on how to achieve a desired result by performing a list of specified action(s) or steps. 
-\
-\
-There are several elements in TOD, including - but not limited to:
-* Defining audience & user scenarios (=The Pain)
-* "The Why" and what the product is used for (= purpose of the documentation)
-* Defined desired goal or desired result (= success criteria)
-* How to do it (= Your task in alleviating The Pain)
+**The main steps in TOD include:**
+* Defining the audience & user scenarios (=Who experiences The Pain - and how)
+* "The Why": What is this product used for? 
+* Defined goal or desired result (= Succes Criteria)
+* How to do it (= Alleviating "The Pain")
 
-The content in any such documents each have its own requirements for optimal user experience. This all comes down to the audience who uses the instructions. 
+**TOD often include graphics and various formatting elements:**
 
-### Example: Task-oriented documentation 
+* Infographics
+* Pictures / videos of humans performing a specific task 
+* Interactive content such as text boxes or chatbots
+* 2-3 lines per paragraph to improve scannability
+* Front-loaded sentences with user keywords
+* Bullets, lists and tables
+* A glossary for product specific terms 
+* Table of Contents (optional)
+* A harmonious color theme for easy reading
 
-Typical examples of TOD are:
+### EXAMPLE: Types of TOD: Task-Oriented Documentation 
+
 * FAQ's, Trouble shooting guides, Step-by-Step guides
 * Setup or instruction manuals
 * User guides / manuals
 * Workflows
 * Scripts for customer service 
-* Release notes
-* Procedure documents, workflows 
-* etc.
-
-TOD usually relies on visuals such as:
-
-* Infographics
-* Pictures of humans using the product
-* Interactive / Video content 
-* Short paragraphs of 2-3 lines each
-* Front-loaded sentences and user keywords
-* Bullets, lists and tables
-* A glossary 
-* Table of Contents (TOC) for larger documents
-* A harmonious color theme
+* Release notes 
+* Process documentation and specific workflows 
 
 **Visual example of a TOD:**
 \
@@ -141,6 +126,7 @@ width="150"
 
 
 ## Structured Writing <a id="concept_structured"></a>
+
 
 ### Information mapping <a id="concept_infomap"></a>
 
