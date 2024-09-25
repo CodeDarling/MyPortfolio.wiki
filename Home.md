@@ -1,1 +1,117 @@
-Welcome to the MyPortfolio wiki!
+## Definition of technical writing:
+
+`In a nutshell, technical writing aids SOMEONE in doing SOMETHING to achieve a GOAL` 
+\
+`=> In essence, TW removes all non-essential information from a text and leave only what a user need:`
+\
+\
+Technical writing is great - but not limited to content such as:
+
+* Product academies (relating to a product)
+* Knowledge bases (e.g. as FAQs, guides etc.)
+* Organizing internal knowledge in a company
+* Chatbots (or writing scripts for AI / bots)
+* ...and many more. 
+
+***
+
+## Table of Contents
+
+- **TECHNICAL WRITING IN SOFTWARE DOCUMENTATION**
+    - [Functional Documentation](https://github.com/CodeDarling/MyPortfolio/wiki/Functional-Documentation)
+    - [Task-oriented Documentation](https://github.com/CodeDarling/MyPortfolio/wiki/Task%E2%80%90oriented-documentation)
+    - [Structured Writing](#concept_structured)
+        - [_Information mapping_](#concept_infomap)
+        - [_DITA_](#concept_dita)
+        - [_XML & tags_](#concept_xml)
+    - [Information architecture](#concept_architecture) 
+- **HOW TO WRITE TECHNICAL DOCUMENTATION**
+    - [Define audience](#task_audience) 
+    - [Define user scenarios](#task_scenario)
+    - [Research](#task_research)
+    - [The writing process](#task_writing)
+    - [Feedback from the users](#task_feedback)
+        - [_How to organize feedback_](#task_organize_feedback) 
+        - [_Tools_](#task_tools) 
+- **REFERENCES**
+    - [_List of questions to define audience and information needs_](#ref_audience)
+    - [_The 7 most common information types in a document_](#ref_infotypes)
+    - [_The topic tag_](#ref_topic)
+    - [_Definition of DITA_](#ref_dita) 
+    - [_3 core tags used in DITA_](#ref_ditatags)
+    - [_3 core concepts in DITA_](#ref_ditaconcepts)
+    - [_Definition of a TASK hierarchy_](#ref_hierarchy)
+ 
+## Technical Writing for software documentation
+ 
+In software documentation two types of documentation is widely used to structure documentation: 
+\
+\
+**FUNCTIONAL** and **TASK-ORIENTED** documentation
+\
+\
+Knowing how to harmonize and structure documentation allows a company to increase productivity and spend time on the (most) important things. Streamlined and harmonized content can save a lot of time ...
+\
+\
+<img src="https://github.com/CodeDarling/MyPortfolio/blob/fa38634508b21c78be65013a0f09feb5932aa074/standards.png" 
+/>
+
+
+
+
+## Structured Writing <a id="concept_structured"></a>
+
+
+### Information mapping <a id="concept_infomap"></a>
+
+### Example: Information mapping
+
+### DITA <a id="concept_dita"></a>
+
+### Example: DITA
+
+### XML & Tags <a id="concept_xml"></a>
+
+###: Example: XML tags
+
+### Information architecture <a id="concept_architecture"</a>
+
+### Example: Information architecture
+
+
+## How to write technical documentation 
+
+### Define audience <a id="task_audience"></a>
+
+### Example: Audience
+
+### Define user scenarios <a id="task_scenario"></a>
+
+### Example: User scenarios  
+
+### Research <a id="task_research"></a>
+
+### Example: Research
+
+### The writing process <a id="task_writing"></a>
+
+### Example: The writing process 
+
+## Feedback from the users <a id="task_feedback"></a>
+
+### How to organize feedback from users <a id="task_organize_feedback"></a>
+
+### Tools <a id="task_tools"></a>
+
+### Example of using tools to organize feedback
+
+## References
+### List of questions to define audience and information needs <a id="ref_audience"></a>
+### The 7 most common information types in a document <a id="ref_infotypes"></a>
+### The <topic> tag <a id="ref_topic"</a>
+### Definition of DITA <a id="ref_dita"></a>
+### 3 core <tags> used in DITA <a id="ref_ditatags"></a>
+### 3 core concepts in DITA (Document, maps, files) <a id="ref_ditaconcepts"></a>
+### Definition of a TASK hierarchy <a id="ref_hierarchy"></a>
+
+
