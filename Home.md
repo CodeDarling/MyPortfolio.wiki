@@ -5,7 +5,7 @@
 - [Functional Documentation](https://github.com/CodeDarling/MyPortfolio/wiki/Functional-Documentation)
 - [Task-oriented Documentation](https://github.com/CodeDarling/MyPortfolio/wiki/Task%E2%80%90oriented-documentation)
 - [Structured Writing](https://github.com/CodeDarling/MyPortfolio/wiki/Structured-Writing)
-   - [_Information mapping_] (#concept_infomap)
+   - [_Information mapping_](#concept_infomap)
    - [_DITA_](https://github.com/CodeDarling/MyPortfolio/wiki/DITA)
    - [_XML & tags_](#concept_xml)
    - [Information architecture](#concept_architecture) 
