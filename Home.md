@@ -59,54 +59,6 @@ Knowing how to harmonize and structure documentation allows a company to increas
 />
 
 
-
-
-## Structured Writing <a id="concept_structured"></a>
-
-
-### Information mapping <a id="concept_infomap"></a>
-
-### Example: Information mapping
-
-### DITA <a id="concept_dita"></a>
-
-### Example: DITA
-
-### XML & Tags <a id="concept_xml"></a>
-
-###: Example: XML tags
-
-### Information architecture <a id="concept_architecture"</a>
-
-### Example: Information architecture
-
-
-## How to write technical documentation 
-
-### Define audience <a id="task_audience"></a>
-
-### Example: Audience
-
-### Define user scenarios <a id="task_scenario"></a>
-
-### Example: User scenarios  
-
-### Research <a id="task_research"></a>
-
-### Example: Research
-
-### The writing process <a id="task_writing"></a>
-
-### Example: The writing process 
-
-## Feedback from the users <a id="task_feedback"></a>
-
-### How to organize feedback from users <a id="task_organize_feedback"></a>
-
-### Tools <a id="task_tools"></a>
-
-### Example of using tools to organize feedback
-
 ## References
 ### List of questions to define audience and information needs <a id="ref_audience"></a>
 ### The 7 most common information types in a document <a id="ref_infotypes"></a>
