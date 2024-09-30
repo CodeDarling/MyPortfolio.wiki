@@ -16,7 +16,7 @@
 - [The writing process - under construction](#task_writing)
 - [Feedback from the users - under construction](#task_feedback)
 - [How to organize feedback - under construction](#task_organize_feedback) 
-  - [_Tools_](#task_tools) 
+  - [_Tools - under construction_](#task_tools) 
 #### REFERENCES
 - [_List of questions to define audience and information needs_](#ref_audience)
 - [_The 7 most common information types in a document_](#ref_infotypes)
