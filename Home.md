@@ -1,7 +1,7 @@
 ## Content
 
 #### TECHNICAL WRITING 
-- [DEFINITION of technical writing (external link)](#definition) 
+- [DEFINITION of technical writing](#definition) 
 - [Functional Documentation (external link)](https://github.com/CodeDarling/MyPortfolio/wiki/Functional-Documentation)
 - [Task-oriented Documentation (external link)](https://github.com/CodeDarling/MyPortfolio/wiki/Task%E2%80%90oriented-documentation)
 - [Structured Writing (external link)](https://github.com/CodeDarling/MyPortfolio/wiki/Structured-Writing)
