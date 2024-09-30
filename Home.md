@@ -1,21 +1,21 @@
-## Table of Contents
+## Content
 
 #### TECHNICAL WRITING 
-- [DEFINITION of technical writing](#definition) 
-- [Functional Documentation](https://github.com/CodeDarling/MyPortfolio/wiki/Functional-Documentation)
-- [Task-oriented Documentation](https://github.com/CodeDarling/MyPortfolio/wiki/Task%E2%80%90oriented-documentation)
-- [Structured Writing](https://github.com/CodeDarling/MyPortfolio/wiki/Structured-Writing)
-   - [_Information mapping_](#concept_infomap)
-   - [_DITA_](https://github.com/CodeDarling/MyPortfolio/wiki/DITA)
-   - [_XML & tags_](#concept_xml)
-   - [Information architecture](#concept_architecture) 
+- [DEFINITION of technical writing (external link)](#definition) 
+- [Functional Documentation (external link)](https://github.com/CodeDarling/MyPortfolio/wiki/Functional-Documentation)
+- [Task-oriented Documentation (external link)](https://github.com/CodeDarling/MyPortfolio/wiki/Task%E2%80%90oriented-documentation)
+- [Structured Writing (external link)](https://github.com/CodeDarling/MyPortfolio/wiki/Structured-Writing)
+   - [_Information mapping (external link)_](#concept_infomap)
+   - [_DITA (external link)_](https://github.com/CodeDarling/MyPortfolio/wiki/DITA)
+   - [_XML & Tags (external link - updating)_](#concept_xml)
+   - [_Information architecture (external link - updating)_](#concept_architecture) 
 #### HOW TO WRITE TECHNICAL DOCUMENTATION 
-- [Define audience](#task_audience) 
-- [Define user scenarios](#task_scenario)
-- [Research](#task_research)
-- [The writing process](#task_writing)
-- [Feedback from the users](#task_feedback)
-- [How to organize feedback](#task_organize_feedback) 
+- [Define audience - under construction](#task_audience) 
+- [Define user scenarios - under construction](#task_scenario)
+- [Research - under construction](#task_research)
+- [The writing process - under construction](#task_writing)
+- [Feedback from the users - under construction](#task_feedback)
+- [How to organize feedback - under construction](#task_organize_feedback) 
   - [_Tools_](#task_tools) 
 #### REFERENCES
 - [_List of questions to define audience and information needs_](#ref_audience)
@@ -80,10 +80,24 @@ Knowing how to harmonize and structure documentation allows a company to increas
 ### Definition of a TASK hierarchy <a id="ref_hierarchy"></a>
 
 - **PROCEDURE** - the process of doing something to achieve a desired outcome/result, e.g. "How to assemble a bicycle"
-  - **TASK 1** - The assignment, e.g.: Assemble the bicycle
-    - **STAGE 1** - The parts in the TASK, e.g.: Build the frame
+  - **TASK 1** - The assignment
+    - **STAGE 1** - Part 1 of the TASK
       - _**STEP 1** - Instructions_
       - _**STEP 2** - Instructions_
+    - **STAGE 2** - Part 2 of the TASK
+      - _**STEP 1** - Instructions_
+      - _**STEP 2** - Instructions_
+
+### Example: Making a Task-hierarchy
+
+- **PROCEDURE** - "How to assemble a bicycle"
+  - **TASK 1** - Assemble the bicycle
+    - **STAGE 1** - Build the frame of the bicycle
+      - _**STEP 1** - Join Part A and B. Part B must be perpendicular to Part A._
+      - _**STEP 2** - Use Screw # 5 and connect the holes_
+      - _**STEP 3** - Use Screw #6 and #7 to connect Part C to A and B so they form a triangle_
     - **STAGE 2** - Pump the tires
-      - _**STEP 1** - Instructions_
-      - _**STEP 2** - Instructions_
+      - _**STEP 1** - Add the tire to the wires_
+      - _**STEP 2** - Set the new wheel into the fork of part K_
+
+etc.
