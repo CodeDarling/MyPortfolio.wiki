@@ -20,10 +20,6 @@
 #### REFERENCES
 - [_List of questions to define audience and information needs_](#ref_audience)
 - [_The 7 most common information types in a document_](#ref_infotypes)
-- [_The topic tag_](#ref_topic)
-- [_Definition of DITA_](#ref_dita) 
-- [_3 core tags used in DITA_](#ref_ditatags)
-- [_3 core concepts in DITA_](#ref_ditaconcepts)
 - [_Definition of a TASK hierarchy_](#ref_hierarchy)
  
 ## Definition of technical writing: <a id="definition"></a>
@@ -61,11 +57,33 @@ Knowing how to harmonize and structure documentation allows a company to increas
 
 ## References
 ### List of questions to define audience and information needs <a id="ref_audience"></a>
+- Why are they doing The Task? 
+- WHERE are they doing The Task?
+- WHAT is the environment they are in while doing The Task?
+- HOW do they consume the instructions in The Task?
+- Are they alone or with others while doing The Task?
+- WHAT is their average age while doing The Task?
+- WHAT is their educational level for The Task?
+- WHAT is their language level(s) to read and do The Task?
+- WILL they be evaluated while or after doing The Task?
+
 ### The 7 most common information types in a document <a id="ref_infotypes"></a>
-### The <topic> tag <a id="ref_topic"</a>
-### Definition of DITA <a id="ref_dita"></a>
-### 3 core <tags> used in DITA <a id="ref_ditatags"></a>
-### 3 core concepts in DITA (Document, maps, files) <a id="ref_ditaconcepts"></a>
+
+- Concept
+- Procedure
+- Process
+- Principle
+- Fact
+- Structure
+- Classification
+
 ### Definition of a TASK hierarchy <a id="ref_hierarchy"></a>
 
-
+- **PROCEDURE** - the process of doing something to achieve a desired outcome/result, e.g. "How to assemble a bicycle"
+  - **TASK 1** - The assignment, e.g.: Assemble the bicycle
+    - **STAGE 1** - The parts in the TASK, e.g.: Build the frame
+      - _**STEP 1** - Instructions_
+      - _**STEP 2** - Instructions_
+    - **STAGE 2** - Pump the tires
+      - _**STEP 1** - Instructions_
+      - _**STEP 2** - Instructions_
