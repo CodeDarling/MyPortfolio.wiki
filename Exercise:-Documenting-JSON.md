@@ -1,8 +1,8 @@
-# Documentation exercise 1: Weather forecast for one day
+# Exercise 1: Weather forecast for one day
 
 {
 \
-"date": "2015-09-01",
+"date": "2024-09-01",
 \
 "description": "sunny",
 \
@@ -27,7 +27,7 @@
 | windSpeed | The wind speed | Number| In kilometers per hour |
 | danger | true if the weather conditions are dangerous, false if otherwise| Boolean| ---|
 
-# Documentation Exercise 2: Weather forecast for 3 days
+# Exercise 2: Weather forecast for 3 days
 
 {
 \
@@ -39,7 +39,7 @@
 \
 {
 \
-"date": "2015-09-01",
+"date": "2024-09-01",
 \
 "description": "sunny",
 \
@@ -55,7 +55,7 @@
 \
 {
 \
-"date": "2015-09-02",
+"date": "2024-09-02",
 \
 "description": "overcast",
 \
@@ -102,3 +102,38 @@
 | | minTemp | The lowest temperature| Number| In degrees Celcius |
 | | windSpeed | The wind speed | Number| In kilometers per hour |
 | | danger | True if the weather conditions are dangerous, false if otherwise| Boolean| ---|
+
+# Exercise 3: A Meeting request
+
+{
+\
+"meeting" : {
+\
+"time": "2015-09-01 10:00",
+\
+"duration": 60,
+\
+"description": "2016 Strategic Planning Meeting",
+\
+"location": "Building 23, Room 206",
+\
+"reminder": 15,
+\
+"invitees": ["michael@example.com", "thelma@example.com",
+\
+"david@example.com", "leon@example.com"]
+\
+}
+\
+}
+*This table describes a meeting request sent
+
+| Element    | Indent. Element | Description | Type | Required | Notes |
+| -----------| ----------------|------------ | ---- | -------- | ----- |
+| Meeting |-| Top-level| Meeting data object|-| Required |
+| | time| Day and time. Time is GMT | String| Required | Time format is YYYY-DD-MM HH:SS|
+| | duration | Duration of the meeting in minutes | Number | Required | - |
+| | description | The agenda of the meeting | String | Required | - | 
+| | location    | The location of the meeting | String | Optional | "" |
+| | reminder | How many minutes before the meeting a reminder event should take place | Number | Optional | Default is: 10 minutes |
+| | invitees | List of email addresses of people invited | Array of string | Optional | strings should be valid email adresses. Default is an empty array |
