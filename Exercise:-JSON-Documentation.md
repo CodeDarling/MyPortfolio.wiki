@@ -1,6 +1,7 @@
 # Exercise 1: Weather forecast for one day
 
-JSON:
+**The JSON file:**
+\
 \
 {
 \
@@ -31,7 +32,7 @@ JSON:
 
 # Exercise 2: Weather forecast for 3 days
 
-JSON:
+**The JSON file:**
 \
 {
 \
@@ -109,7 +110,7 @@ JSON:
 
 # Exercise 3: A Meeting request
 
-JSON:
+**The JSON file:**
 {
 \
 "meeting" : {
