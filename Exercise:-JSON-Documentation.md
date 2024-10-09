@@ -1,5 +1,7 @@
 # Exercise 1: Weather forecast for one day
 
+JSON:
+\
 {
 \
 "date": "2024-09-01",
@@ -16,7 +18,7 @@
 \
 }
 
-**This element represents one day's weather forecast data**
+**Documentation: This element represents one day's weather forecast data**
 
 | Element | Description | Type | Notes |
 | ------- | ----------- | ---- | ----- |
@@ -29,6 +31,8 @@
 
 # Exercise 2: Weather forecast for 3 days
 
+JSON:
+\
 {
 \
 "longitude": 47.60,
@@ -71,7 +75,7 @@
 \
 {
 \
-"date": "2015-09-03",
+"date": "2024-09-03",
 \
 "description": "raining",
 \
@@ -105,6 +109,7 @@
 
 # Exercise 3: A Meeting request
 
+JSON:
 {
 \
 "meeting" : {
