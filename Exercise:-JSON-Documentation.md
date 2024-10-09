@@ -34,6 +34,7 @@
 
 **The JSON file:**
 \
+\
 {
 \
 "longitude": 47.60,
@@ -96,7 +97,7 @@
 
 **The table below describes the elements in a three-day weather forecast**
 
-| Element      | Indent. Element | Description | Type | Notes |
+| Element      | (Ind.) Element | Description | Type | Notes |
 | -----------| - |----------- | ---- | ----- |
 | longitude || Longitude of the location | Number | -|
 | latitude | - | Latitude of the location  | Number | - |
@@ -111,6 +112,8 @@
 # Exercise 3: A Meeting request
 
 **The JSON file:**
+\
+\
 {
 \
 "meeting" : {
@@ -132,9 +135,11 @@
 }
 \
 }
-*This table describes a meeting request sent
+\
+\
+**This table describes a meeting request sent**
 
-| Element    | Indent. Element | Description | Type | Required | Notes |
+| Element    | (Ind.) Element | Description | Type | Required | Notes |
 | -----------| ----------------|------------ | ---- | -------- | ----- |
 | Meeting |-| Top-level| Meeting data object|-| Required |
 | | time| Day and time. Time is GMT | String| Required | Time format is YYYY-DD-MM HH:SS|
