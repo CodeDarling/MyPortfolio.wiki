@@ -105,7 +105,7 @@
 | Element | Description | Type | Notes |
 |---------|-------------|------|-------|
 | time | the hourly time-data | String | Format: HH:MM |
-| Device | One or more objects with data from each device | [device](#device)-element | |
+| device | One or more objects with data from each device | [device](#device)-element | |
 
 ***
 
