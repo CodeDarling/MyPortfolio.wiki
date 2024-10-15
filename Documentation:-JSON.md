@@ -63,7 +63,7 @@ This JSON file represents one day of weather forecast data
 ```
 
 ## Exercise 2: Documentation
-**The table below describes the elements in a three-day weather forecast**
+**The JSON file describes the elements in a three-day weather forecast**
 
 | Element      | (Ind.) Element | Description | Type | Notes |
 | -----------| - |----------- | ---- | ----- |
