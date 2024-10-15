@@ -12,7 +12,7 @@
 </dailyForecast>
 ```
 
-# Exercise 1: XML Documentation
+## Documentation of Exercise 1
 
 | Element |  | Description | Type | Notes |
 | ------- | ------------ |----------- | ---- | ----- |
@@ -25,6 +25,8 @@
 |  | danger | true if the weather conditions are dangerous, false if otherwise| Boolean| |
 
 
+***
+
 # Exercise 2: TV Program recording
 
 ```XML
@@ -36,7 +38,7 @@
 </recordTV>
 ```
 
-# Exercise 2: XML Documentation
+## Documentation of Exercise 2
 
 | Element |  |  | Description | Type | Required | Notes |
 | --------| ------- | ------- |-------------|------|--------- | ----- |
@@ -49,6 +51,9 @@
 |  |  | hours | Number of hours | Number | Required | |
 |  | station |  |  | Station data| Required | |
 |  |  | channel | The channel to record the content from | Number | Required | |
+
+
+***
 
 # Exercise 3: Temperature and humidity 
 
@@ -84,14 +89,13 @@
 </dailyData>
 ```
 
-# Exercise 3: Documentation (separate XML tables)
+## Documentation of Exercise 3 (separate XML tables)
 
 **Top Level**
 | Element | Description | Type |
 |---------|-------------|------|
 | dailyData | Temperature and humidity for one day | [dailyData](#dailyData) element |
 
-***
 
 **< dailyData ><a id="dailyData"></a>** : Represents humidity for one day
 | Element | Description | Type | Notes |
@@ -99,7 +103,6 @@
 | date | The day the temperature is taken | String | Format: YYYY-MM-DD |
 | hourlyData | Temperature and humidity for 1 hour | [hourlyData](#hourlyData) element | |
 
-***
 
 **< hourlyData ><a id="hourlyData"></a>** : Represents temperature for the current hour
 | Element | Description | Type | Notes |
@@ -107,7 +110,6 @@
 | time | the hourly time-data | String | Format: HH:MM |
 | device | One or more objects with data from each device | [device](#device)-element | |
 
-***
 
 **< device ><a id="device"></a>** : Contains temperature and humidity data from any device
 | Element | Description | Type | Notes | 
