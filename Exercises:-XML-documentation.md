@@ -17,15 +17,7 @@
 
 # Exercise 2: TV Program recording
 
-< recordTV >
-\
-< when date="2015-06-01" time="18:00" format="24"/ >
-\
-< duration hours="1.5"/ >
-\
-< station channel="54"/ >
-\
-< /recordTV >
+![XML file - tv recording](https://github.com/CodeDarling/MyPortfolio/blob/9519405cbcddf938842be45a5c940971591194cc/XML%20file%20-%20record%20TV%20content.png)
 
 # Exercise 2: Documentation
 
@@ -43,34 +35,34 @@
 
 # Exercise 3: Temperature and humidity (seperate XML tables)
 
-Link to the XML file here
+![XML file example - seperate tables](https://github.com/CodeDarling/MyPortfolio/blob/38319e1b2373464e679e44610bf2d066d367f035/XML%20file%20-%20seperate%20tables.png)
 
 # Exercise 3: Documentation
 
 **Top Level**
 | Element | Description | Type |
 |---------|-------------|------|
-| dailyData | Temperature and humidity for one day | dailyData element |
+| dailyData | Temperature and humidity for one day | [dailyData](#dailyData) element |
 
 ***
 
-**< dailyData > : Represents humidity for one day**
+**< dailyData ><a id="dailyData"></a> : Represents humidity for one day**
 | Element | Description | Type | Notes |
 | --------| ------------| -----| ------|
 | date | The day the temperature is taken | String | Format: YYYY-MM-DD |
-| hourlyData | Temperature and humidity for 1 hour | hourlyData element | |
+| hourlyData | Temperature and humidity for 1 hour | [hourlyData](#hourlyData) element | |
 
 ***
 
-**< hourlyData > : Represents temperature for the current hour**
+**< hourlyData ><a id="hourlyData"></a> : Represents temperature for the current hour**
 | Element | Description | Type | Notes |
 |---------|-------------|------|-------|
 | time | the hourly time-data | String | Format: HH:MM |
-| Device | One or more objects with data from each device | Device-element | |
+| Device | One or more objects with data from each device | [device](#device)-element | |
 
 ***
 
-**< device > : Contains temperature and humidity data from any device** 
+**< device ><a id="device"></a> : Contains temperature and humidity data from any device** 
 | Element | Description | Type | Notes | 
 | --------|-------------|------|-------|
 | id | The device ID | Number | |
