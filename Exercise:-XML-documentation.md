@@ -12,7 +12,7 @@
 | - | maxTemp | The highest temperature | Number | In degrees Celcius |
 | - | minTemp | The lowest temperature| Number| In degrees Celcius |
 | - |windSpeed | The wind speed | Number| In kilometers per hour |
-| - ||danger | true if the weather conditions are dangerous, false if otherwise| Boolean| ---|
+| - | danger | true if the weather conditions are dangerous, false if otherwise| Boolean| ---|
 
 
 
