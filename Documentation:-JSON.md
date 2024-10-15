@@ -67,44 +67,33 @@ This JSON file represents one day of weather forecast data
 
 | Element      | (Ind.) Element | Description | Type | Notes |
 | -----------| - |----------- | ---- | ----- |
-| longitude || Longitude of the location | Number | -|
-| latitude | - | Latitude of the location  | Number | - |
-| forecast | - | forecast for the specific day | An Array of daily forecast Objects | - |
+| longitude || Longitude of the location | Number | |
+| latitude |  | Latitude of the location  | Number |  |
+| forecast |  | forecast for the specific day | An Array of daily forecast Objects |  |
 | | date | Date of the forecast| String| Date format: YYYY-MM-DD| 
 | | description | Text description for the specific weather | String | Description can have these values: "sunny", "overcast", "partly cloudy", "raining" or "snowing" |
 | | maxTemp | The highest temperature | Number | In degrees Celcius |
 | | minTemp | The lowest temperature| Number| In degrees Celcius |
 | | windSpeed | The wind speed | Number| In kilometers per hour |
-| | danger | True if the weather conditions are dangerous, false if otherwise| Boolean| ---|
+| | danger | True if the weather conditions are dangerous, false if otherwise| Boolean| |
 
 # Exercise 3: A Meeting request
 
 **The JSON file:**
-\
-\
+```JSON
 {
-\
 "meeting" : {
-\
 "time": "2015-09-01 10:00",
-\
 "duration": 60,
-\
 "description": "2016 Strategic Planning Meeting",
-\
 "location": "Building 23, Room 206",
-\
 "reminder": 15,
-\
 "invitees": ["michael@example.com", "thelma@example.com",
-\
 "david@example.com", "leon@example.com"]
-\
 }
-\
 }
-\
-\
+```
+
 **This table describes a meeting request sent**
 
 | Element    | (Ind.) Element | Description | Type | Required | Notes |
