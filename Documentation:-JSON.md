@@ -11,7 +11,7 @@
 "danger": false
 }
 ```
-## Exercise 1: Documentation
+## Documentation of Exercise 1
 
 This JSON file represents one day of weather forecast data
 
@@ -23,6 +23,9 @@ This JSON file represents one day of weather forecast data
 | minTemp | The lowest temperature| Number| In degrees Celcius |
 | windSpeed | The wind speed | Number| In kilometers per hour |
 | danger | true if the weather conditions are dangerous, false if otherwise| Boolean| ---|
+
+
+***
 
 # Exercise 2: Weather forecast for 3 days
 
@@ -62,7 +65,7 @@ This JSON file represents one day of weather forecast data
 }
 ```
 
-## Exercise 2: Documentation
+## Documentation of Exercise 2
 **The JSON file describes the elements in a three-day weather forecast**
 
 | Element      | (Ind.) Element | Description | Type | Notes |
@@ -76,6 +79,9 @@ This JSON file represents one day of weather forecast data
 | | minTemp | The lowest temperature| Number| In degrees Celcius |
 | | windSpeed | The wind speed | Number| In kilometers per hour |
 | | danger | True if the weather conditions are dangerous, false if otherwise| Boolean| |
+
+
+***
 
 # Exercise 3: A Meeting request
 
@@ -93,6 +99,8 @@ This JSON file represents one day of weather forecast data
 }
 }
 ```
+
+## Documentation of Exercise 3
 
 **This table describes a meeting request sent**
 
