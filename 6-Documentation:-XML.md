@@ -89,6 +89,12 @@
 </dailyData>
 ```
 
+Notes:
+
+- Time is local time
+- Temperature is in degrees Fahrenheit
+- Humidity is percentage
+
 ## Documentation of Exercise 3 (separate XML tables)
 
 **Top Level**
