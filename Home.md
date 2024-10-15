@@ -19,7 +19,7 @@
   - [_Tools - under construction_](#task_tools) 
 #### REFERENCES
 - [_1 List of questions to define audience and information needs_](#ref_audience)
-- [_2 The 7 most common information types in a document_](#ref_infotypes)
+- [_2 The seven (most) common information types in a document_](#ref_infotypes)
 - [_3 Definition of a TASK hierarchy_](#ref_hierarchy)
 
 ***
