@@ -1,4 +1,4 @@
-## Content
+## Table of contents
 
 #### TECHNICAL WRITING 
 - [DEFINITION of technical writing](#definition) 
