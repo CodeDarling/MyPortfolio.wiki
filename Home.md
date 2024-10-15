@@ -2,13 +2,13 @@
 
 #### TECHNICAL WRITING 
 - [DEFINITION of technical writing](#definition) 
-- [Functional Documentation (external link)](https://github.com/CodeDarling/MyPortfolio/wiki/Functional-Documentation)
-- [Task-oriented Documentation (external link)](https://github.com/CodeDarling/MyPortfolio/wiki/Task%E2%80%90oriented-documentation)
-- [Structured Writing (external link)](https://github.com/CodeDarling/MyPortfolio/wiki/Structured-Writing)
-   - [_Information mapping (external link)_](#concept_infomap)
-   - [_DITA (external link)_](https://github.com/CodeDarling/MyPortfolio/wiki/DITA)
-   - [_XML & Tags (external link - updating)_](#concept_xml)
-   - [_Information architecture (external link - updating)_](#concept_architecture) 
+- [Functional Documentation (ext.)](https://github.com/CodeDarling/MyPortfolio/wiki/Functional-Documentation)
+- [Task-oriented Documentation (ext.)](https://github.com/CodeDarling/MyPortfolio/wiki/Task%E2%80%90oriented-documentation)
+- [Structured Writing (ext.)](https://github.com/CodeDarling/MyPortfolio/wiki/Structured-Writing)
+   - [_Information mapping (ext.)_](#concept_infomap)
+   - [_DITA (ext.)_](https://github.com/CodeDarling/MyPortfolio/wiki/DITA)
+   - [_XML & Tags (ext.) - under construction_](#concept_xml)
+   - [_Information architecture (ext.) - under construction_](#concept_architecture) 
 #### HOW TO WRITE TECHNICAL DOCUMENTATION 
 - [Define audience - under construction](#task_audience) 
 - [Define user scenarios - under construction](#task_scenario)
@@ -18,9 +18,11 @@
 - [How to organize feedback - under construction](#task_organize_feedback) 
   - [_Tools - under construction_](#task_tools) 
 #### REFERENCES
-- [_List of questions to define audience and information needs_](#ref_audience)
-- [_The 7 most common information types in a document_](#ref_infotypes)
-- [_Definition of a TASK hierarchy_](#ref_hierarchy)
+- [_1 List of questions to define audience and information needs_](#ref_audience)
+- [_2 The 7 most common information types in a document_](#ref_infotypes)
+- [_3 Definition of a TASK hierarchy_](#ref_hierarchy)
+
+***
  
 ## Definition of technical writing: <a id="definition"></a>
 
@@ -54,9 +56,11 @@ Knowing how to harmonize and structure documentation allows a company to increas
 <img src="https://github.com/CodeDarling/MyPortfolio/blob/fa38634508b21c78be65013a0f09feb5932aa074/standards.png" 
 />
 
+***
+
 
 ## References
-### List of questions to define audience and information needs <a id="ref_audience"></a>
+### 1 List of questions to define audience and information needs <a id="ref_audience"></a>
 - Why are they doing The Task? 
 - WHERE are they doing The Task?
 - WHAT is the environment they are in while doing The Task?
@@ -67,7 +71,7 @@ Knowing how to harmonize and structure documentation allows a company to increas
 - WHAT is their language level(s) to read and do The Task?
 - WILL they be evaluated while or after doing The Task?
 
-### The 7 most common information types in a document <a id="ref_infotypes"></a>
+### 2 The seven (most) common information types in a document <a id="ref_infotypes"></a>
 
 - Concept
 - Procedure
@@ -77,7 +81,7 @@ Knowing how to harmonize and structure documentation allows a company to increas
 - Structure
 - Classification
 
-### Definition of a TASK hierarchy <a id="ref_hierarchy"></a>
+### 3 Definition of a TASK hierarchy <a id="ref_hierarchy"></a>
 
 - **PROCEDURE** - the process of doing something to achieve a desired outcome/result, e.g. "How to assemble a bicycle"
   - **TASK 1** - The assignment
@@ -100,4 +104,3 @@ Knowing how to harmonize and structure documentation allows a company to increas
       - _**STEP 1** - Add the tire to the wires_
       - _**STEP 2** - Set the new wheel into the fork of part K_
 
-etc.
