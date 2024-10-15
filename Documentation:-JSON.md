@@ -1,25 +1,19 @@
 # Exercise 1: Weather forecast for one day
 
-**The JSON file:**
-\
-\
+**JSON file:**
+```JSON
 {
-\
 "date": "2024-09-01",
-\
 "description": "sunny",
-\
 "maxTemp": 22,
-\
 "minTemp": 20,
-\
 "windSpeed": 12,
-\
 "danger": false
-\
 }
+```
+## Exercise 1: Documentation
 
-**Documentation: This element represents one day's weather forecast data**
+This JSON file represents one day of weather forecast data
 
 | Element | Description | Type | Notes |
 | ------- | ----------- | ---- | ----- |
@@ -32,69 +26,43 @@
 
 # Exercise 2: Weather forecast for 3 days
 
-**The JSON file:**
-\
-\
+**JSON file:**
+```JSON
 {
-\
 "longitude": 47.60,
-\
 "latitude": 122.33,
-\
 "forecasts": [
-\
 {
-\
-"date": "2024-09-01",
-\
-"description": "sunny",
-\
-"maxTemp": 22,
-\
-"minTemp": 20,
-\
-"windSpeed": 12,
-\
-"danger": false
-\
-},
-\
-{
-\
-"date": "2024-09-02",
-\
-"description": "overcast",
-\
-"maxTemp": 21,
-\
-"minTemp": 17,
-\
-"windSpeed": 15,
-\
-"danger": false
-\
-},
-\
-{
-\
-"date": "2024-09-03",
-\
-"description": "raining",
-\
-"maxTemp": 20,
-\
-"minTemp": 18,
-\
-"windSpeed": 13,
-\
-"danger": false
-\
-}
-\
-]
-\
-}
 
+"date": "2024-09-01",
+"description": "sunny",
+"maxTemp": 22,
+"minTemp": 20,
+"windSpeed": 12,
+"danger": false
+},
+{
+"date": "2024-09-02",
+"description": "overcast",
+"maxTemp": 21,
+"minTemp": 17,
+"windSpeed": 15,
+"danger": false
+},
+{
+
+"date": "2024-09-03",
+"description": "raining",
+"maxTemp": 20,
+"minTemp": 18,
+"windSpeed": 13,
+"danger": false
+}
+]
+}
+```
+
+## Exercise 2: Documentation
 **The table below describes the elements in a three-day weather forecast**
 
 | Element      | (Ind.) Element | Description | Type | Notes |
