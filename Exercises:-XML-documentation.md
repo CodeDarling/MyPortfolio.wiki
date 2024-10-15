@@ -15,7 +15,7 @@
 | - | danger | true if the weather conditions are dangerous, false if otherwise| Boolean| ---|
 
 
-# Exercise: TV Program recording
+# Exercise 2: TV Program recording
 
 < recordTV >
 \
@@ -27,10 +27,52 @@
 \
 < /recordTV >
 
-# Documentation 2
+# Exercise 2: Documentation
 
-| Element | Element | Element | Description | Type | Required | Notes |
+| Element |  |  | Description | Type | Required | Notes |
 | --------| ------- | ------- |-------------|------|--------- | ----- |
-|recordTV | --------|---------| Top-level   | TV & program data | Required | ----|
+|recordTV |  |  | Top-level   | TV & program data | Required | - |
+|  | when | - | The day and time of the recording | Date and time data | Required | - |
+|  |  | date | The date | String | Optional | Format: YYYY-MM-DD. Default is today's date |
+|  |  | time | Time the program begins | String | Required | Format: HH:MM with AM or PM afterwards for hour format |
+|  |  | format | Format of time - either 12 or 24 | Number | Required | Valid values: 12 or 24 |
+|  | duration | - | Lenght of the TV program | Number data | Required | |
+|  |  | hours | Number of hours | Number | Required | |
+|  | station | - | - | Station data| Required | |
+|  |  | channel | The channel to record the content from | Number | Required | |
 
+# Exercise 3: Temperature and humidity (XML seperate tables)
 
+Link to the XML file here
+
+# Exercise 3: Documentation
+
+**Top Level**
+| Element | Description | Type |
+|---------|-------------|------|
+| dailyData | Temperature and humidity for one day | dailyData element |
+
+***
+
+**< dailyData > : Represents humidity for one day**
+| Element | Description | Type | Notes |
+| --------| ------------| -----| ------|
+| date | The day the temperature is taken | String | Format: YYYY-MM-DD |
+| hourlyData | Temperature and humidity for 1 hour | hourlyData element | |
+
+***
+
+**< hourlyData > : Represents temperature for the current hour**
+| Element | Description | Type | Notes |
+|---------|-------------|------|-------|
+| time | the hourly time-data | String | Format: HH:MM |
+| Device | One or more objects with data from each device | Device-element | |
+
+***
+
+**< device > : Contains temperature and humidity data from any device** 
+| Element | Description | Type | Notes | 
+| --------|-------------|------|-------|
+| id | The device ID | Number | |
+| temperature | The measured temperature in Fahrenheit | Number | |
+| humidity | The measured temperature in humidity % | Number | |
