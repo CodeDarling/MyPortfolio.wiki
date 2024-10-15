@@ -41,7 +41,7 @@
 |  | station | - | - | Station data| Required | |
 |  |  | channel | The channel to record the content from | Number | Required | |
 
-# Exercise 3: Temperature and humidity (XML seperate tables)
+# Exercise 3: Temperature and humidity (seperate XML tables)
 
 Link to the XML file here
 
