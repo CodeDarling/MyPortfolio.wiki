@@ -84,7 +84,7 @@
 </dailyData>
 ```
 
-# Exercise 3: Documentation (seperate XML tables)
+# Exercise 3: Documentation (separate XML tables)
 
 **Top Level**
 | Element | Description | Type |
@@ -93,7 +93,7 @@
 
 ***
 
-**< dailyData ><a id="dailyData"></a> : Represents humidity for one day**
+**< dailyData ><a id="dailyData"></a>** : Represents humidity for one day
 | Element | Description | Type | Notes |
 | --------| ------------| -----| ------|
 | date | The day the temperature is taken | String | Format: YYYY-MM-DD |
@@ -101,7 +101,7 @@
 
 ***
 
-**< hourlyData ><a id="hourlyData"></a> : Represents temperature for the current hour**
+**< hourlyData ><a id="hourlyData"></a>** : Represents temperature for the current hour
 | Element | Description | Type | Notes |
 |---------|-------------|------|-------|
 | time | the hourly time-data | String | Format: HH:MM |
@@ -109,7 +109,7 @@
 
 ***
 
-**< device ><a id="device"></a> : Contains temperature and humidity data from any device** 
+**< device ><a id="device"></a>** : Contains temperature and humidity data from any device
 | Element | Description | Type | Notes | 
 | --------|-------------|------|-------|
 | id | The device ID | Number | |
