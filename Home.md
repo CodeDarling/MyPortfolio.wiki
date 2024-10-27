@@ -6,14 +6,12 @@
 
 #### TECHNICAL WRITING 
 - [DEFINITION of technical writing](#definition) 
-#### HOW TO WRITE TECHNICAL DOCUMENTATION 
-- [Define audience - under construction](#task_audience) 
-- [Define user scenarios - under construction](#task_scenario)
-- [Research - under construction](#task_research)
-- [The writing process - under construction](#task_writing)
-- [Feedback from the users - under construction](#task_feedback)
-- [How to organize feedback - under construction](#task_organize_feedback) 
-  - [_Tools - under construction_](#task_tools) 
+- Where does technical documentation fit in?(#fit)
+#### TYPES OF TECHNICAL CONTENT
+- FAQ's
+- Step-by-step 
+- Trouble Shooting guides
+- Technical writing for software documentation
 #### REFERENCES
 - [_1 List of questions to define audience and information needs_](#ref_audience)
 - [_2 The seven (most) common information types in a document_](#ref_infotypes)
@@ -28,13 +26,19 @@
 `=> In essence, TW removes all non-essential information from a text and leave only what a user need:`
 \
 \
-Technical writing is great - but not limited to content such as:
+***
 
-* Product academies (relating to a product)
-* Knowledge bases (e.g. as FAQs, guides etc.)
-* Organizing internal knowledge in a company
-* Chatbots (or writing scripts for AI / bots)
-* ...and many more. 
+## Where does Technical writing fit in?
+
+| Platforms | Great for | Content types | Examples |
+|------------|------------|------------ |----------|
+|Product Academies| Customer retention, customer onboarding | Download ressources, teaching materials| HubSpot Academy |
+| Knowledge bases|Self service, offloading Support Dept., Improving customer experience, **specific problems* | FAQs, Troubleshooting guides, Installation guides etc.| FitBit Knowledge base |
+|Internal Knowledge | Process doc., Sales, Support, increasing productivity |  SOPs, internal FAQs, onboarding, operations playbook | Intranet |
+|Chatbots & AI | Most things, beware of audience tech skills | Conversational scripts with embedded keywords | IKEAs help bot Anna |
+
+
+
 
 ***
 
@@ -54,7 +58,6 @@ Knowing how to harmonize and structure documentation allows a company to increas
 />
 
 ***
-
 
 ## References
 ### 1 List of questions to define audience and information needs <a id="ref_audience"></a>
