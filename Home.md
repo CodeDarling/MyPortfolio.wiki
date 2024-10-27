@@ -85,7 +85,7 @@
   - Optimize content
 
 ### Main goal(s)
-- Execute and compete task from A to B successfully
+- Execute and complete task from A to B successfully
   - Execute the task yourself before writing and/or publishing the content
 
 ### Elements in an Step-by-Step
