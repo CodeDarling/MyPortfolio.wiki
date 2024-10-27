@@ -1,5 +1,5 @@
 
-### NOTE: Please refer to PAGES sidebar for more content
+### NOTE: Please refer to PAGES sidebar for more content --->
 ***
 
 ## Table of contents
