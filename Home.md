@@ -134,7 +134,7 @@
 
 ***
 
-## Technical Writing for software documentation <a id="softwaredoc></a>
+## Technical Writing for software documentation <a id="softwaredoc"></a>
  
 In software documentation two types of documentation is widely used to structure documentation: 
 \
