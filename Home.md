@@ -28,7 +28,7 @@
 \
 ***
 
-## Where does Technical writing fit in?
+## Where does Technical writing fit in? <a id="fit"></a>
 
 | Platforms | Great for | Content types | Examples |
 |------------|------------|------------ |----------|
