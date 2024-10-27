@@ -7,11 +7,11 @@
 #### TECHNICAL WRITING 
 - [DEFINITION of technical writing](#definition) 
 - [Where is technical documentation used?](#used)
-#### TYPES OF TECHNICAL CONTENT
-- FAQ's
-- Step-by-step 
-- Trouble Shooting guides
-- Technical writing for software documentation
+#### TECHNICAL CONTENT
+- [FAQ's](#faq)
+- [Step-by-step](#step) 
+- [Trouble Shooting guides](#trouble)
+- [Technical writing for software documentation](#softwaredoc)
 #### REFERENCES
 - [_1 List of questions to define audience and information needs_](#ref_audience)
 - [_2 The seven (most) common information types in a document_](#ref_infotypes)
@@ -37,13 +37,104 @@
 |Internal Knowledge | Process doc., Sales, Support, increasing productivity |  SOPs, internal FAQs, onboarding, operations playbook | Intranet |
 |Chatbots & AI | Most things, beware of audience tech skills | Conversational scripts with embedded keywords | IKEAs help bot Anna |
 
+***
+## FAQs
+
+### Consists of
+- 1 question
+- 1 answer
+  - Content: Specific, standardized and quick to answer 
+
+### Crucial step(s) 
+- Research
+  - Source: Customer surveys, sales feedback, product reviews, support department, app store reviews etc.
+- Categorizing content
+  - Look for common themes/trends and categorize them in topics / sections
+
+### Main goal(s)
+- Helping customers, but not focused on executing tasks
+  - Define: Type of user scenarios and content
 
 
+### A great FAQ section contains: 
+- Title
+- Intro: What is this about?
+- Q&A: Use the same words as the user
+- Related info: Link to other resources
+- Is searchable and SEO optimized
 
 ***
 
+## Step-by-Step guides / user manuals <a id="step"></a>
 
-## Technical Writing for software documentation
+### Consists of
+- Chronological organized info
+- Front-loaded sentences
+- Graphics (if relevant)
+
+### Crucial step(s)
+- Identify and organize only **essential** information
+- Break process down into bite sized pieces
+  - Define audience (See "References) 
+  - Try to match most use cases and users
+  - Ask questions: Who, what, why, where etc.
+  - Make an outline of the step-by-step to find missing information
+  - Use a task hiearchy (See "References")
+  - Write it
+  - Ask for feedback
+  - Optimize content
+
+### Main goal(s)
+- Execute and compete task from A to B successfully
+  - Execute the task yourself before writing and/or publishing the content
+
+### Elements in an Step-by-Step
+
+- Title
+- Intro
+- Before you begin
+- Step-by-step (the actual guide)
+- Contact information to support department 
+
+| Element | Explained |
+| --------| ----------|
+| Title | Use active tone of voice (present time) |
+| Intro | What kind of process is executed / why is it important / where is it located / What is the purpose / What is it used for, various conditions (e.g. model) / Is it a product, feature, process or other? |
+| Before you begin | Apply "Make sure that..." sentences|
+| Step-by-step | Use front-loaded sentences that start with The Pain / Use keywords in the first / Paragraphs with 2-3 to improve scannability / Number the steps |
+|Contact information | Always provide visible and easy to read contact info for support |
+
+***
+
+## Trouble shooting guides <a id="trouble"></a>
+
+### Consists of 
+- A story "action tree" 
+  - Build your own, perhaps with use cases
+- A tree structure 
+  - 2-3 options to choose from
+- Always include "Was this helpful?" buttons
+
+### Crucial Step(s)
+- Ask the right questions
+  - Use the Step-by-step guides and/or use cases for inspiration
+- Identify keywords for the text
+- Cover most user scenarios
+
+### Main goal(s)
+- Helping with an existing product or service
+
+
+A great trouble shooter guide is relevant for:
+- Customers
+- Internal teams
+- When testing new features
+- Sales
+- Support & Customer Service
+
+***
+
+## Technical Writing for software documentation <a id="softwaredoc></a>
  
 In software documentation two types of documentation is widely used to structure documentation: 
 \
