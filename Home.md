@@ -115,22 +115,33 @@
   - 2-3 options on each "branch" (aka issue)
 - Always include "Was this helpful?" feedback options
 
-### Crucial Step(s)
+### Crucial step(s)
 - Ask the right questions
   - Use the Step-by-step guide or Customer Support 
+  - Define the pain(s)
 - Identify important keywords
 - Cover most user scenarios
+- Find all the possible solutions, including common mistakes, known issues + unknown issues (use creativity)
+- Update the information regularly 
+- Write the solutions and include graphics (if relevant)
 
 ### Main goal(s)
 - Helping with an existing product or service
+- Helping Customer Service, Sales etc.
 
 
 ### A trouble shooter guide is great for:
+- Developers
 - Customers
 - Internal teams
 - When testing new features
 - Sales
 - Support & Customer Service
+
+| TS Guides are used in | Skills needed to write it |
+|-----------|------------|
+| User manuals / Knowledge bases / Product websites etc. | Deep product knowledge and understanding: Try to approach it like a detective who collects evidence to solve a mystery |
+
 
 ***
 
