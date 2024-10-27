@@ -138,6 +138,8 @@
 - Sales
 - Support & Customer Service
 
+#### Main features of the troubleshooter guide 
+
 | TS Guides are used in | Skills needed to write it |
 |-----------|------------|
 | User manuals / Knowledge bases / Product websites etc. | Deep product knowledge and understanding: Try to approach it like a detective who collects evidence to solve a mystery |
