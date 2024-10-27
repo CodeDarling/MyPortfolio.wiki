@@ -6,7 +6,7 @@
 
 #### TECHNICAL WRITING 
 - [DEFINITION of technical writing](#definition) 
-- Where does technical documentation fit in?(#fit)
+- [Where is technical documentation used?](#used)
 #### TYPES OF TECHNICAL CONTENT
 - FAQ's
 - Step-by-step 
@@ -28,7 +28,7 @@
 \
 ***
 
-## Where does Technical writing fit in? <a id="fit"></a>
+## Where does Technical writing fit in? <a id="used"></a>
 
 | Platforms | Great for | Content types | Examples |
 |------------|------------|------------ |----------|
