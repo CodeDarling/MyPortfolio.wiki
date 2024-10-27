@@ -75,10 +75,10 @@
 ### Crucial step(s)
 - Identify and organize only **essential** information
 - Break process down into bite sized pieces
-  - Define audience (See "References) 
+  - Define audience (See "References") 
   - Try to match most use cases and users
   - Ask questions: Who, what, why, where etc.
-  - Make an outline of the step-by-step to find missing information
+  - Make an outline of the step-by-step => locates missing information
   - Use a task hiearchy (See "References")
   - Write it
   - Ask for feedback
@@ -94,15 +94,15 @@
 - Intro
 - Before you begin
 - Step-by-step (the actual guide)
-- Contact information to support department 
+- Contact information to Customer Support 
 
 | Element | Explained |
 | --------| ----------|
 | Title | Use active tone of voice (present time) |
-| Intro | What kind of process is executed / why is it important / where is it located / What is the purpose / What is it used for, various conditions (e.g. model) / Is it a product, feature, process or other? |
-| Before you begin | Apply "Make sure that..." sentences|
-| Step-by-step | Use front-loaded sentences that start with The Pain / Use keywords in the first / Paragraphs with 2-3 to improve scannability / Number the steps |
-|Contact information | Always provide visible and easy to read contact info for support |
+| Intro | What kind of process is executed / Why is it important / Where is it located / What is the purpose / What is it used for / Various conditions (e.g. model) / Is it a product, feature, process or other? |
+| Before you begin | Use "Make sure that..." sentences|
+| Step-by-step | Use front-loaded sentences / Start with The Pain / Use keywords in the first / Paragraphs with 2-3 to improve scannability / Number the steps |
+|Contact information | Always provide visible and easy to find contact information to Customer Service & Support |
 
 ***
 
@@ -110,22 +110,22 @@
 
 ### Consists of 
 - A story "action tree" 
-  - Build your own, perhaps with use cases
-- A tree structure 
-  - 2-3 options to choose from
-- Always include "Was this helpful?" buttons
+  - Build your own with use cases
+- A "tree structure" 
+  - 2-3 options on each "branch" (aka issue)
+- Always include "Was this helpful?" feedback options
 
 ### Crucial Step(s)
 - Ask the right questions
-  - Use the Step-by-step guides and/or use cases for inspiration
-- Identify keywords for the text
+  - Use the Step-by-step guide or Customer Support 
+- Identify important keywords
 - Cover most user scenarios
 
 ### Main goal(s)
 - Helping with an existing product or service
 
 
-### A great trouble shooter guide is relevant for:
+### A trouble shooter guide is great for:
 - Customers
 - Internal teams
 - When testing new features
