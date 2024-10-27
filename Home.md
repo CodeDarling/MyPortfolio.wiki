@@ -1,14 +1,11 @@
+
+### NOTE: Please refer to sidebar for more content
+***
+
 ## Table of contents
 
 #### TECHNICAL WRITING 
 - [DEFINITION of technical writing](#definition) 
-- [Functional Documentation (ext.)](https://github.com/CodeDarling/MyPortfolio/wiki/Functional-Documentation)
-- [Task-oriented Documentation (ext.)](https://github.com/CodeDarling/MyPortfolio/wiki/Task%E2%80%90oriented-documentation)
-- [Structured Writing (ext.)](https://github.com/CodeDarling/MyPortfolio/wiki/Structured-Writing)
-   - [_Information mapping (ext.)_](#concept_infomap)
-   - [_DITA (ext.)_](https://github.com/CodeDarling/MyPortfolio/wiki/DITA)
-   - [_XML & Tags (ext.) - under construction_](#concept_xml)
-   - [_Information architecture (ext.) - under construction_](#concept_architecture) 
 #### HOW TO WRITE TECHNICAL DOCUMENTATION 
 - [Define audience - under construction](#task_audience) 
 - [Define user scenarios - under construction](#task_scenario)
