@@ -33,7 +33,7 @@
 | Platforms | Great for | Content types | Examples |
 |------------|------------|------------ |----------|
 |Product Academies| Customer retention, customer onboarding | Download ressources, teaching materials| HubSpot Academy |
-| Knowledge bases|Self service, offloading Support Dept., Improving customer experience, *specific problems* | FAQs, Troubleshooting guides, Installation guides etc.| FitBit Knowledge base |
+| Knowledge bases|Self service, offloading Support Dept., Improving customer experience *(specific problems)* | FAQs, Troubleshooting guides, Installation guides etc.| FitBit Knowledge base |
 |Internal Knowledge | Process doc., Sales, Support, increasing productivity |  SOPs, internal FAQs, onboarding, operations playbook | Intranet |
 |Chatbots & AI | Most things, beware of audience tech skills | Conversational scripts with embedded keywords | IKEAs help bot Anna |
 
