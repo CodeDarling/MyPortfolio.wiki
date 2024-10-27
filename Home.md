@@ -125,7 +125,7 @@
 - Helping with an existing product or service
 
 
-A great trouble shooter guide is relevant for:
+### A great trouble shooter guide is relevant for:
 - Customers
 - Internal teams
 - When testing new features
