@@ -8,7 +8,7 @@
 - [DEFINITION of technical writing](#definition) 
 - [Where is technical documentation used?](#used)
 #### TECHNICAL CONTENT
-- [FAQ's](#faq)
+- [FAQs](#faq)
 - [Step-by-step](#step) 
 - [Trouble Shooting guides](#trouble)
 - [Technical writing for software documentation](#softwaredoc)
