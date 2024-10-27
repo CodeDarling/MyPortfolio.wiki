@@ -19,13 +19,13 @@
 
 ***
  
-## Definition of technical writing: <a id="definition"></a>
+## Definition of technical writing <a id="definition"></a>
 
 `In a nutshell, technical writing aids SOMEONE in doing SOMETHING to achieve a GOAL` 
 \
-`=> In essence, TW removes all non-essential information from a text and leave only what a user need:`
-\
-\
+`=> In essence, TW removes all non-essential information from a text and leave only what a user need`
+
+
 ***
 
 ## Where does Technical writing fit in? <a id="used"></a>
