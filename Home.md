@@ -38,7 +38,7 @@
 |Chatbots & AI | Most things, beware of audience tech skills | Conversational scripts with embedded keywords | IKEAs help bot Anna |
 
 ***
-## FAQs
+## FAQs <a id="faq"></a>
 
 ### Consists of
 - 1 question
