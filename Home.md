@@ -7,14 +7,16 @@
 #### TECHNICAL WRITING 
 - [DEFINITION of technical writing](#definition) 
 - [Where is technical documentation used?](#used)
-- <a href="https://github.com/CodeDarling/MyPortfolio/wiki/3-Structured-Writing" target="_blank">Structured Writing</a>
-- <a href="https://github.com/CodeDarling/MyPortfolio/wiki/4-DITA" target="_blank">DITA</a>
-
 #### TECHNICAL CONTENT
 - [FAQs](#faq)
 - [Step-by-step](#step) 
 - [Trouble Shooting guides](#trouble)
 - [Technical writing for software documentation](#softwaredoc)
+  - <a href="https://github.com/CodeDarling/MyPortfolio/wiki/5-Documentation:-JSON" target="_blank">JSON Documentation (exercises)</a>
+  - <a href="https://github.com/CodeDarling/MyPortfolio/wiki/6-Documentation:-XML" target="_blank">XML Documentation (exercises)</a>
+#### TECHNICAL WRITING FRAMEWORK & METHODOLOGY 
+- <a href="https://github.com/CodeDarling/MyPortfolio/wiki/3-Structured-Writing" target="_blank">Structured Writing</a>
+- <a href="https://github.com/CodeDarling/MyPortfolio/wiki/4-DITA" target="_blank">DITA</a>
 #### REFERENCES
 - [_1 List of questions to define audience and information needs_](#ref_audience)
 - [_2 The seven (most) common information types in a document_](#ref_infotypes)
