@@ -153,7 +153,7 @@ In software documentation two types of documentation is widely used to structure
 \
 \
 - **<a href="https://github.com/CodeDarling/MyPortfolio/wiki/1-Functional-Documentation" target="_blank">FUNCTIONAL**</a>: Starting point/ from scratch / out-of-the-box instructions ("1st screen" or "first time turning the device on")
-- **TASK-ORIENTED**: Operating a device or doing tasks using the software or product
+- **<a href="https://github.com/CodeDarling/MyPortfolio/wiki/2-Task%E2%80%90oriented-documentation" target="_blank">TASK-ORIENTED**</a>: Operating a device or doing tasks using the software or product
 \
 \
 
