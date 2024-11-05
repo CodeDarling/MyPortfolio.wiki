@@ -152,7 +152,8 @@
 In software documentation two types of documentation is widely used to structure documentation: 
 \
 \
-**FUNCTIONAL** and **TASK-ORIENTED** documentation
+- **FUNCTIONAL**: Starting point/ from scratch / out-of-the-box instructions ("1st screen" or "first time turning the device on")
+- **TASK-ORIENTED**: Operating a device or doing tasks using the software or product
 \
 \
 Knowing how to harmonize and structure documentation allows a company to increase productivity and spend time on the (most) important things. Streamlined and harmonized content can save a lot of time ...
