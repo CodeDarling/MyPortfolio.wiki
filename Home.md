@@ -75,11 +75,11 @@
 ### Crucial step(s)
 - Identify and organize only **essential** information
 - Break process down into bite sized pieces
-  - Define audience (See "References") 
+  - Define audience (See [reference](#ref_audience)) 
   - Try to match most use cases and users
   - Ask questions: Who, what, why, where etc.
-  - Make an outline of the step-by-step => locates missing information
-  - Use a task hiearchy (See "References")
+  - Make an outline of the step-by-step (= a rough list of tasks and steps). This locates missing info. 
+  - Use a task hiearchy (See [reference](#ref_hierarchy))
   - Write it
   - Ask for feedback
   - Optimize content
