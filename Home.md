@@ -7,6 +7,9 @@
 #### TECHNICAL WRITING 
 - [DEFINITION of technical writing](#definition) 
 - [Where is technical documentation used?](#used)
+- <a href="https://github.com/CodeDarling/MyPortfolio/wiki/3-Structured-Writing" target="_blank">Structured Writing</a>
+- <a href="https://github.com/CodeDarling/MyPortfolio/wiki/4-DITA" target="_blank">DITA</a>
+
 #### TECHNICAL CONTENT
 - [FAQs](#faq)
 - [Step-by-step](#step) 
