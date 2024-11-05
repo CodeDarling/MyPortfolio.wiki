@@ -12,6 +12,7 @@
   - <a href="https://github.com/CodeDarling/MyPortfolio/wiki/6-Documentation:-XML" target="_blank">XML Documentation (exercises)</a>
 #### TECHNICAL WRITING FRAMEWORK & METHODOLOGY 
 - <a href="https://github.com/CodeDarling/MyPortfolio/wiki/3-Structured-Writing" target="_blank">Structured Writing</a>
+- <a href="https://github.com/CodeDarling/MyPortfolio/wiki/6-XML" target="_blank">XML</a>
 - <a href="https://github.com/CodeDarling/MyPortfolio/wiki/4-DITA" target="_blank">DITA</a>
 #### REFERENCES
 - [_1 List of questions to define audience and information needs_](#ref_audience)
