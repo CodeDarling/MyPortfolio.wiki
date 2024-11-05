@@ -1,7 +1,3 @@
-
-### NOTE: Please refer to PAGES sidebar for more content --->
-***
-
 ## Table of contents
 
 #### TECHNICAL WRITING 
