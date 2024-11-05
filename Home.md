@@ -152,11 +152,11 @@
 In software documentation two types of documentation is widely used to structure documentation: 
 \
 \
-- **FUNCTIONAL**: Starting point/ from scratch / out-of-the-box instructions ("1st screen" or "first time turning the device on")
+- **<a href="https://github.com/CodeDarling/MyPortfolio/wiki/1-Functional-Documentation" target="_blank">FUNCTIONAL**</a>: Starting point/ from scratch / out-of-the-box instructions ("1st screen" or "first time turning the device on")
 - **TASK-ORIENTED**: Operating a device or doing tasks using the software or product
 \
 \
-Knowing how to harmonize and structure documentation allows a company to increase productivity and spend time on the (most) important things. Streamlined and harmonized content can save a lot of time ...
+
 \
 \
 <img src="https://github.com/CodeDarling/MyPortfolio/blob/fa38634508b21c78be65013a0f09feb5932aa074/standards.png" 
