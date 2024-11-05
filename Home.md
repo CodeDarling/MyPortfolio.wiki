@@ -153,13 +153,9 @@
 ## Technical Writing for software documentation <a id="softwaredoc"></a>
  
 In software documentation two types of documentation is widely used to structure documentation: 
-\
-\
+
 - **<a href="https://github.com/CodeDarling/MyPortfolio/wiki/1-Functional-Documentation" target="_blank">FUNCTIONAL**</a>: Starting point/ from scratch / out-of-the-box instructions ("1st screen" or "first time turning the device on")
 - **<a href="https://github.com/CodeDarling/MyPortfolio/wiki/2-Task%E2%80%90oriented-documentation" target="_blank">TASK-ORIENTED**</a>: Operating a device or doing tasks using the software or product
-\
-\
-
 \
 \
 <img src="https://github.com/CodeDarling/MyPortfolio/blob/fa38634508b21c78be65013a0f09feb5932aa074/standards.png" 
