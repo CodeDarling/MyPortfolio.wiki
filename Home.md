@@ -157,6 +157,8 @@ BPMN 2.0 is a framework for visualizing and standardizing business processes, of
 BPM is used across many industries to document all the various steps in a standardized business process from start to end, using text and graphical elements to enhance understanding and collaboration across platforms, departments and business functions.
 BPMN makes a process easier to understand for many audiences, including non-technical users.
 
+\
+Fun fact: A BPMN diagram sometimes looks a bit like an E/R diagram (Entity Relationship Diagrams) although the application areas are very different as the E/R diagrams shows the relationship between various data sources and their relationship to each other.
 ***
 
 ## Technical Writing for software documentation <a id="softwaredoc"></a>
