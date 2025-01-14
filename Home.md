@@ -14,7 +14,7 @@
 - <a href="https://github.com/CodeDarling/MyPortfolio/wiki/3-Structured-Writing" target="_blank">Structured Writing</a>
 - <a href="https://github.com/CodeDarling/MyPortfolio/wiki/6-XML" target="_blank">XML</a>
 - <a href="https://github.com/CodeDarling/MyPortfolio/wiki/4-DITA" target="_blank">DITA</a>
-- BPMN 2.0 for SOPs (#BPMN)
+- [BPMN for writing SOPs](#BPMN)
 #### REFERENCES
 - [_1 List of questions to define audience and information needs_](#ref_audience)
 - [_2 The seven (most) common information types in a document_](#ref_infotypes)
@@ -150,13 +150,14 @@
 
 ***
 
-## BPMN Business Process Model & Notataion <a id="BPMN"></a>
+## BPMN: Business Process Model & Notataion (BPMN 2.0) <a id="BPMN"></a>
 
 BPMN 2.0 is a framework for visualizing and standardizing business processes, often referred to as "SOPs" in the technical writing industry. 
 
 BPM is used across many industries to document all the various steps in a standardized business process from start to end, using text and graphical elements to enhance understanding and collaboration across platforms, departments and business functions.
 BPMN makes a process easier to understand for many audiences, including non-technical users.
 
+***
 
 ## Technical Writing for software documentation <a id="softwaredoc"></a>
  
