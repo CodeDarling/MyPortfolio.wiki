@@ -14,6 +14,7 @@
 - <a href="https://github.com/CodeDarling/MyPortfolio/wiki/3-Structured-Writing" target="_blank">Structured Writing</a>
 - <a href="https://github.com/CodeDarling/MyPortfolio/wiki/6-XML" target="_blank">XML</a>
 - <a href="https://github.com/CodeDarling/MyPortfolio/wiki/4-DITA" target="_blank">DITA</a>
+- BPMN 2.0 (for SOPs)
 #### REFERENCES
 - [_1 List of questions to define audience and information needs_](#ref_audience)
 - [_2 The seven (most) common information types in a document_](#ref_infotypes)
