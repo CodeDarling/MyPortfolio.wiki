@@ -159,7 +159,7 @@ BPMN is used across many industries to document all the various steps in a stand
 BPMN makes a process easier to understand for many audiences, including non-technical users.
 
 \
-**FUN FACT:** A BPMN diagram sometimes looks a bit like an E/R diagram (Entity Relationship Diagrams) although the application areas are very different as the E/R diagrams shows the relationship between various data sources and their relationship to each other.
+**FUN FACT:** A BPMN diagram sometimes looks a bit like an E/R diagram (Entity Relationship Diagram) although the application areas are very different. The E/R diagram is systems-oriented and shows the relationship between its data sources while the BPMN focus on an operating business process (often with humans involved).
 ***
 
 ## Technical Writing for software documentation <a id="softwaredoc"></a>
