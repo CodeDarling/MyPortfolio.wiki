@@ -19,6 +19,7 @@
 - [_1 List of questions to define audience and information needs_](#ref_audience)
 - [_2 The seven (most) common information types in a document_](#ref_infotypes)
 - [_3 Definition of a TASK hierarchy_](#ref_hierarchy)
+- [_4 The 10 Steps in writing a SOP_](#SOP)
 
 ***
  
@@ -207,7 +208,7 @@ In software documentation two types of documentation is widely used to structure
       - _**STEP 1** - Instructions_
       - _**STEP 2** - Instructions_
 
-### Example: Making a Task-hierarchy
+#### Example: Making a Task-hierarchy
 
 - **PROCEDURE** - "How to assemble a bicycle"
   - **TASK 1** - Assemble the bicycle
@@ -219,3 +220,15 @@ In software documentation two types of documentation is widely used to structure
       - _**STEP 1** - Add the tire to the wires_
       - _**STEP 2** - Set the new wheel into the fork of part K_
 
+### 4 The 10 Steps when creating a SOP <a id="SOP"></a>
+
+- 1 Determine the Purpose / Goal for the SOP (The "Why")
+- 2 Determine Stakeholders and Creators
+- 3 Define the end-user
+- 4 Determine scope and format
+- 5 Gather all information
+- 6 What should be included in the SOP (and what should not)
+- 7 Review the written document
+- 8 Train end-users
+- 9 Test and update SOP
+- 10 Implementation + review and update
