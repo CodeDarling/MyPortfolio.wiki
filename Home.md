@@ -7,7 +7,7 @@
 - [FAQs](#faq)
 - [Step-by-step](#step) 
 - [Trouble Shooting guides](#trouble)
-- [Technical writing for software documentation](#softwaredoc)
+- [Software documentation](#softwaredoc)
   - <a href="https://github.com/CodeDarling/MyPortfolio/wiki/5-Documentation:-JSON" target="_blank">JSON Documentation (exercises)</a>
   - <a href="https://github.com/CodeDarling/MyPortfolio/wiki/6.1-Documentation:-XML" target="_blank">XML Documentation (exercises)</a>
   - <a href="https://github.com/CodeDarling/MyPortfolio/wiki/7-Documentation:-REST-APIs" target="_blank">RESTful APIs (exercises)</a>
