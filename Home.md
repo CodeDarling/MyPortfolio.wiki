@@ -1,15 +1,16 @@
 ## Table of contents
 
 #### TECHNICAL WRITING 
-- [DEFINITION of technical writing](#definition) 
-- [Where is technical documentation used?](#used)
-#### TECHNICAL CONTENT
+- [Definition](#definition) 
+- [Application: use cases](#used)
+#### TECHNICAL DOCUMENTATION
 - [FAQs](#faq)
 - [Step-by-step](#step) 
 - [Trouble Shooting guides](#trouble)
 - [Technical writing for software documentation](#softwaredoc)
   - <a href="https://github.com/CodeDarling/MyPortfolio/wiki/5-Documentation:-JSON" target="_blank">JSON Documentation (exercises)</a>
   - <a href="https://github.com/CodeDarling/MyPortfolio/wiki/6-Documentation:-XML" target="_blank">XML Documentation (exercises)</a>
+  - <a href="https://github.com/CodeDarling/MyPortfolio/wiki/7-Documentation:-REST-APIs" target="_blank">RESTful APIs (exercises)</a>
 #### TECHNICAL WRITING FRAMEWORK & METHODOLOGY 
 - <a href="https://github.com/CodeDarling/MyPortfolio/wiki/3-Structured-Writing" target="_blank">Structured Writing</a>
 - <a href="https://github.com/CodeDarling/MyPortfolio/wiki/6-XML" target="_blank">XML</a>
